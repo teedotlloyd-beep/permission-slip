@@ -6,7 +6,7 @@ Hi, I'm Tonieka, a ServiceNow CSA. I built Permission Slip as a portfolio projec
 
 > I built this on my Personal Developer Instance (Australia release). All the people, schools, tools and data in it are made up.
 
-🎮 **[Try the live demo](https://claude.ai/artifact/Rn9YsoUqXH4oRAzPHiT32m)** · 📺 [Walkthrough video](#) _(coming soon)_ · [Demo script](docs/DEMO.md) · [Every challenge I hit](docs/CHALLENGES.md)
+🎮 **[Try the live demo](https://teedotlloyd-beep.github.io/permission-slip-demo/)** · 📺 [Walkthrough video](#) _(coming soon)_ · [Demo script](docs/DEMO.md) · [Every challenge I hit](docs/CHALLENGES.md)
 
 ---
 
@@ -206,7 +206,7 @@ None of this is built yet. It's what I'd like to add next, grouped by release.
 
 ## Live demo
 
-🎮 **Try it:** [Permission Slip demo](https://claude.ai/artifact/Rn9YsoUqXH4oRAzPHiT32m)
+🎮 **Try it:** [Permission Slip demo](https://teedotlloyd-beep.github.io/permission-slip-demo/)
 
 📺 **Video:** _link coming soon_
 
@@ -219,7 +219,7 @@ The video follows my [demo script](docs/DEMO.md):
 5. **Delores** opens the Review workspace, and **Gerald** the auditor opens the dashboard in read-only mode.
 6. I run the ATF test and it passes.
 
-My PDI goes to sleep when nobody's using it, so I made a **[clickable demo](https://claude.ai/artifact/Rn9YsoUqXH4oRAzPHiT32m)** you can try anytime. It's a copy of my portal that runs in your browser with sample data. Use **Viewing as** to switch between Penny, Delores, Rex and Gerald, or click **Guided tour**. If you want to see the real thing on ServiceNow, reach out and I'll walk you through it.
+My PDI goes to sleep when nobody's using it, so I made a **[clickable demo](https://teedotlloyd-beep.github.io/permission-slip-demo/)** you can try anytime. It's a copy of my portal that runs in your browser with sample data. Use **Viewing as** to switch between Penny, Delores, Rex and Gerald, or click **Guided tour**. If you want to see the real thing on ServiceNow, reach out and I'll walk you through it.
 
 ---
 
