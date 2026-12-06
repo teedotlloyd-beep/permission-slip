@@ -1,0 +1,385 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<unload unload_date="2026-12-06 17:02:24">
+<kb_knowledge action="INSERT_OR_UPDATE">
+<active>true</active>
+<article_id>a21f01688389d710b4397f29feaad3a3</article_id>
+<article_type>text</article_type>
+<author display_value="System Administrator">6816f79cc0a8016401c5a33be04be441</author>
+<base_version display_value=""/>
+<can_read_user_criteria/>
+<cannot_read_user_criteria/>
+<category/>
+<cmdb_ci display_value=""/>
+<comments/>
+<description/>
+<direct>false</direct>
+<disable_commenting>false</disable_commenting>
+<disable_suggesting>false</disable_suggesting>
+<display_attachments>false</display_attachments>
+<display_number>KB0010009 v1.0</display_number>
+<editor_type>ECE</editor_type>
+<flagged>false</flagged>
+<generated_with_now_assist>false</generated_with_now_assist>
+<helpful_count>0</helpful_count>
+<image/>
+<instrumentation_metadata>{"firstLoadTimestamp":1796506128292,"isGenAiGenerated":false,"isGenAiMultiTaskCancelled":false,"taskList":[],"timeTakenToFirstSave":43612,"timeTakenToPublish":55142}</instrumentation_metadata>
+<kb_category display_value="Process">932c412c8349d710b4397f29feaad3a6</kb_category>
+<kb_knowledge_base display_value="Permission Slip Help">bf99cd2c8349d710b4397f29feaad35c</kb_knowledge_base>
+<latest>true</latest>
+<latest_aqi display_value=""/>
+<markdown/>
+<meta/>
+<meta_description>Innovate responsibly. Before you use any AI tool for school work: Get a permission slip first. Check</meta_description>
+<number>KB0010009</number>
+<ownership_group display_value=""/>
+<published>2026-12-05</published>
+<rating/>
+<replacement_article display_value=""/>
+<retired/>
+<revised_by display_value=""/>
+<roles/>
+<scheduled_publish_date/>
+<short_description>AI Use Guidelines</short_description>
+<source display_value=""/>
+<summary display_value="KB0010009">154f45688389d710b4397f29feaad353</summary>
+<sys_class_name>kb_knowledge</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 21:29:31</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>a21f01688389d710b4397f29feaad3a3</sys_id>
+<sys_mod_count>3</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-05 21:29:43</sys_updated_on>
+<sys_view_count>3</sys_view_count>
+<taxonomy_topic display_value=""/>
+<text><![CDATA[<p><strong>Innovate responsibly.</strong> Before you use any AI tool for school work:</p><ol><li><strong>Get a permission slip first.</strong> Check the AI Tool Registry. If the tool isn&#39;t there, use Request a
+        Slip.</li><li><strong>Keep private data private.</strong> Don&#39;t paste student, family or health information into a tool unless
+        its slip allows it.</li><li><strong>A person decides.</strong> AI can suggest, but a staff member makes final decisions about people.</li><li><strong>Check the output.</strong> AI makes mistakes, so read it before you share it.</li><li><strong>Speak up.</strong> If something goes wrong, use the Oops button.</li></ol>]]></text>
+<topic>General</topic>
+<use_count>0</use_count>
+<valid_to>2100-01-01</valid_to>
+<version display_value="1.0">485f49688389d710b4397f29feaad3a3</version>
+<view_as_allowed>true</view_as_allowed>
+<wiki/>
+<workflow_state>published</workflow_state>
+</kb_knowledge>
+<kb_knowledge action="INSERT_OR_UPDATE">
+<active>true</active>
+<article_id>6ecec1288389d710b4397f29feaad3da</article_id>
+<article_type>text</article_type>
+<author display_value="System Administrator">6816f79cc0a8016401c5a33be04be441</author>
+<base_version display_value=""/>
+<can_read_user_criteria/>
+<cannot_read_user_criteria/>
+<category/>
+<cmdb_ci display_value=""/>
+<comments/>
+<description/>
+<direct>false</direct>
+<disable_commenting>false</disable_commenting>
+<disable_suggesting>false</disable_suggesting>
+<display_attachments>false</display_attachments>
+<display_number>KB0010008 v1.0</display_number>
+<editor_type>ECE</editor_type>
+<flagged>false</flagged>
+<generated_with_now_assist>false</generated_with_now_assist>
+<helpful_count>0</helpful_count>
+<image/>
+<instrumentation_metadata>{"firstLoadTimestamp":1796506046698,"isGenAiGenerated":false,"isGenAiMultiTaskCancelled":false,"taskList":[],"timeTakenToFirstSave":63125,"timeTakenToPublish":67713}</instrumentation_metadata>
+<kb_category display_value="When Things Go Wrong">564c8da08389d710b4397f29feaad39c</kb_category>
+<kb_knowledge_base display_value="Permission Slip Help">bf99cd2c8349d710b4397f29feaad35c</kb_knowledge_base>
+<latest>true</latest>
+<latest_aqi display_value=""/>
+<markdown/>
+<meta/>
+<meta_description>If an approved AI tool gives a wrong, unsafe or unfair result, or shares something it shouldn't: Stop</meta_description>
+<number>KB0010008</number>
+<ownership_group display_value=""/>
+<published>2026-12-05</published>
+<rating/>
+<replacement_article display_value=""/>
+<retired/>
+<revised_by display_value=""/>
+<roles/>
+<scheduled_publish_date/>
+<short_description>An AI Tool Did Something Wrong</short_description>
+<source display_value=""/>
+<summary display_value="KB0010008">0a0fc9288389d710b4397f29feaad346</summary>
+<sys_class_name>kb_knowledge</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 21:28:29</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>6ecec1288389d710b4397f29feaad3da</sys_id>
+<sys_mod_count>3</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-05 21:28:34</sys_updated_on>
+<sys_view_count>1</sys_view_count>
+<taxonomy_topic display_value=""/>
+<text><![CDATA[<p>If an approved AI tool gives a wrong, unsafe or unfair result, or shares something it shouldn&#39;t:</p><ol><li>Stop using the tool for that task.</li><li>Report it with the <strong>Oops</strong> button on the Permission Slip portal (coming soon). Say which tool,
+        what happened and when.</li><li>A reviewer looks into it. While they do, the tool&#39;s Registry status may change to <em>Under review</em>.</li></ol><p>You won&#39;t get in trouble for reporting a problem. Reports help keep everyone safe.</p>]]></text>
+<topic>General</topic>
+<use_count>0</use_count>
+<valid_to>2100-01-01</valid_to>
+<version display_value="1.0">970f8d288389d710b4397f29feaad356</version>
+<view_as_allowed>true</view_as_allowed>
+<wiki/>
+<workflow_state>published</workflow_state>
+</kb_knowledge>
+<kb_knowledge action="INSERT_OR_UPDATE">
+<active>true</active>
+<article_id>569e49e48389d710b4397f29feaad3f2</article_id>
+<article_type>text</article_type>
+<author display_value="System Administrator">6816f79cc0a8016401c5a33be04be441</author>
+<base_version display_value=""/>
+<can_read_user_criteria/>
+<cannot_read_user_criteria/>
+<category/>
+<cmdb_ci display_value=""/>
+<comments/>
+<description/>
+<direct>false</direct>
+<disable_commenting>false</disable_commenting>
+<disable_suggesting>false</disable_suggesting>
+<display_attachments>false</display_attachments>
+<display_number>KB0010007 v1.0</display_number>
+<editor_type>ECE</editor_type>
+<flagged>false</flagged>
+<generated_with_now_assist>false</generated_with_now_assist>
+<helpful_count>0</helpful_count>
+<image/>
+<instrumentation_metadata>{"firstLoadTimestamp":1796505995844,"isGenAiGenerated":false,"isGenAiMultiTaskCancelled":false,"taskList":[],"timeTakenToFirstSave":36288,"timeTakenToPublish":40331}</instrumentation_metadata>
+<kb_category display_value="Process">932c412c8349d710b4397f29feaad3a6</kb_category>
+<kb_knowledge_base display_value="Permission Slip Help">bf99cd2c8349d710b4397f29feaad35c</kb_knowledge_base>
+<latest>true</latest>
+<latest_aqi display_value=""/>
+<markdown/>
+<meta/>
+<meta_description>Request: you fill in Request a Slip. Assess: Permission Slip scores the risk and sets the tier. Approve:</meta_description>
+<number>KB0010007</number>
+<ownership_group display_value=""/>
+<published>2026-12-05</published>
+<rating/>
+<replacement_article display_value=""/>
+<retired/>
+<revised_by display_value=""/>
+<roles/>
+<scheduled_publish_date/>
+<short_description>What Happens After I Submit?</short_description>
+<source display_value=""/>
+<summary display_value="KB0010007">87be01288389d710b4397f29feaad349</summary>
+<sys_class_name>kb_knowledge</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 21:27:12</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>569e49e48389d710b4397f29feaad3f2</sys_id>
+<sys_mod_count>3</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-05 21:27:16</sys_updated_on>
+<sys_view_count>0</sys_view_count>
+<taxonomy_topic display_value=""/>
+<text><![CDATA[<ol><li><strong>Request:</strong> you fill in Request a Slip.</li><li><strong>Assess:</strong> Permission Slip scores the risk and sets the tier.</li><li><strong>Approve:</strong> Low is approved right away. Medium goes to your manager, High to the AI Review Board.
+    </li><li><strong>Track:</strong> you get an email with the decision, and approved tools are added to the AI Tool
+        Registry.</li></ol><p><strong>Where to check:</strong> open <em>My Slips</em> on the Permission Slip portal, then open your slip to see its
+    Approval Journey.</p>]]></text>
+<topic>General</topic>
+<use_count>0</use_count>
+<valid_to>2100-01-01</valid_to>
+<version display_value="1.0">c0ce81288389d710b4397f29feaad3e3</version>
+<view_as_allowed>true</view_as_allowed>
+<wiki/>
+<workflow_state>published</workflow_state>
+</kb_knowledge>
+<kb_knowledge action="INSERT_OR_UPDATE">
+<active>true</active>
+<article_id>253e0da48389d710b4397f29feaad38c</article_id>
+<article_type>text</article_type>
+<author display_value="System Administrator">6816f79cc0a8016401c5a33be04be441</author>
+<base_version display_value=""/>
+<can_read_user_criteria/>
+<cannot_read_user_criteria/>
+<category/>
+<cmdb_ci display_value=""/>
+<comments/>
+<description/>
+<direct>false</direct>
+<disable_commenting>false</disable_commenting>
+<disable_suggesting>false</disable_suggesting>
+<display_attachments>false</display_attachments>
+<display_number>KB0010006 v1.0</display_number>
+<editor_type>ECE</editor_type>
+<flagged>false</flagged>
+<generated_with_now_assist>false</generated_with_now_assist>
+<helpful_count>0</helpful_count>
+<image/>
+<instrumentation_metadata>{"firstLoadTimestamp":1796505895145,"isGenAiGenerated":false,"isGenAiMultiTaskCancelled":false,"taskList":[],"timeTakenToFirstSave":54328,"timeTakenToPublish":68570}</instrumentation_metadata>
+<kb_category display_value="Process">932c412c8349d710b4397f29feaad3a6</kb_category>
+<kb_knowledge_base display_value="Permission Slip Help">bf99cd2c8349d710b4397f29feaad35c</kb_knowledge_base>
+<latest>true</latest>
+<latest_aqi display_value=""/>
+<markdown/>
+<meta/>
+<meta_description>Every request gets a risk score from your answers: Touches customer data: +3 Touches internal data: +1</meta_description>
+<number>KB0010006</number>
+<ownership_group display_value=""/>
+<published>2026-12-05</published>
+<rating/>
+<replacement_article display_value=""/>
+<retired/>
+<revised_by display_value=""/>
+<roles/>
+<scheduled_publish_date/>
+<short_description>How Risk Tiers Work</short_description>
+<source display_value=""/>
+<summary display_value="KB0010006">476ec1e48389d710b4397f29feaad348</summary>
+<sys_class_name>kb_knowledge</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 21:25:49</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>253e0da48389d710b4397f29feaad38c</sys_id>
+<sys_mod_count>3</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-05 21:26:03</sys_updated_on>
+<sys_view_count>2</sys_view_count>
+<taxonomy_topic display_value=""/>
+<text><![CDATA[<p>Every request gets a risk score from your answers:</p><ul><li>Touches customer data: &#43;3</li><li>Touches internal data: &#43;1</li><li>Output is shared outside (external audience): &#43;2</li><li>Makes decisions about people: &#43;3</li><li>Touches health data: always High</li></ul><table border="1" cellpadding="6"><tbody><tr><th>Tier</th><th>Points</th><th>Who decides</th></tr><tr><td>Low</td><td>0 to 2</td><td>Approved automatically</td></tr><tr><td>Medium</td><td>3 to 5</td><td>Your manager</td></tr><tr><td>High</td><td>6&#43; or any health data</td><td>The AI Review Board</td></tr></tbody></table><p>You can&#39;t pick your tier. Permission Slip sets it from your answers, so answer honestly.</p>]]></text>
+<topic>General</topic>
+<use_count>0</use_count>
+<valid_to>2100-01-01</valid_to>
+<version display_value="1.0">967e09e48389d710b4397f29feaad364</version>
+<view_as_allowed>true</view_as_allowed>
+<wiki/>
+<workflow_state>published</workflow_state>
+</kb_knowledge>
+<kb_knowledge action="INSERT_OR_UPDATE">
+<active>true</active>
+<article_id>8bed41a48389d710b4397f29feaad315</article_id>
+<article_type>text</article_type>
+<author display_value="System Administrator">6816f79cc0a8016401c5a33be04be441</author>
+<base_version display_value=""/>
+<can_read_user_criteria/>
+<cannot_read_user_criteria/>
+<category/>
+<cmdb_ci display_value=""/>
+<comments/>
+<description/>
+<direct>false</direct>
+<disable_commenting>false</disable_commenting>
+<disable_suggesting>false</disable_suggesting>
+<display_attachments>false</display_attachments>
+<display_number>KB0010005 v1.0</display_number>
+<editor_type>ECE</editor_type>
+<flagged>false</flagged>
+<generated_with_now_assist>false</generated_with_now_assist>
+<helpful_count>0</helpful_count>
+<image/>
+<instrumentation_metadata>{"firstLoadTimestamp":1796505818760,"isGenAiGenerated":false,"isGenAiMultiTaskCancelled":false,"taskList":[],"timeTakenToFirstSave":56719,"timeTakenToPublish":60905}</instrumentation_metadata>
+<kb_category display_value="Data Types">7deb05a08389d710b4397f29feaad35c</kb_category>
+<kb_knowledge_base display_value="Permission Slip Help">bf99cd2c8349d710b4397f29feaad35c</kb_knowledge_base>
+<latest>true</latest>
+<latest_aqi display_value=""/>
+<markdown/>
+<meta/>
+<meta_description>Customer data is information about the people we serve: students, parents and families. Names, grades,</meta_description>
+<number>KB0010005</number>
+<ownership_group display_value=""/>
+<published>2026-12-05</published>
+<rating/>
+<replacement_article display_value=""/>
+<retired/>
+<revised_by display_value=""/>
+<roles/>
+<scheduled_publish_date/>
+<short_description>Customer Data vs. Internal Data</short_description>
+<source display_value=""/>
+<summary display_value="KB0010005">b42e09a48389d710b4397f29feaad3d5</summary>
+<sys_class_name>kb_knowledge</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 21:24:35</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>8bed41a48389d710b4397f29feaad315</sys_id>
+<sys_mod_count>3</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-05 21:24:39</sys_updated_on>
+<sys_view_count>0</sys_view_count>
+<taxonomy_topic display_value=""/>
+<text><![CDATA[<p><strong>Customer data</strong> is information about the people we serve: students, parents and families. Names,
+    grades, contact details, attendance and anything else about a student or family counts.</p><p><strong>Internal data</strong> is information about how we run things: staff schedules, lesson plans, meeting notes,
+    budgets and policies.</p><p><strong>How they score:</strong></p><ul><li>Touches customer data: &#43;3 points</li><li>Touches internal data: &#43;1 point</li></ul><p>If a tool uses both, tick both boxes.</p>]]></text>
+<topic>General</topic>
+<use_count>0</use_count>
+<valid_to>2100-01-01</valid_to>
+<version display_value="1.0">b92ec9a48389d710b4397f29feaad3f7</version>
+<view_as_allowed>true</view_as_allowed>
+<wiki/>
+<workflow_state>published</workflow_state>
+</kb_knowledge>
+<kb_knowledge action="INSERT_OR_UPDATE">
+<active>true</active>
+<article_id>11cc4de08389d710b4397f29feaad3f5</article_id>
+<article_type>text</article_type>
+<author display_value="System Administrator">6816f79cc0a8016401c5a33be04be441</author>
+<base_version display_value=""/>
+<can_read_user_criteria/>
+<cannot_read_user_criteria/>
+<category/>
+<cmdb_ci display_value=""/>
+<comments/>
+<description/>
+<direct>false</direct>
+<disable_commenting>false</disable_commenting>
+<disable_suggesting>false</disable_suggesting>
+<display_attachments>false</display_attachments>
+<display_number>KB0010004 v1.0</display_number>
+<editor_type>ECE</editor_type>
+<flagged>false</flagged>
+<generated_with_now_assist>false</generated_with_now_assist>
+<helpful_count>0</helpful_count>
+<image/>
+<instrumentation_metadata>{"firstLoadTimestamp":1796505516911,"isGenAiGenerated":false,"isGenAiMultiTaskCancelled":false,"taskList":[],"timeTakenToFirstSave":252706,"timeTakenToPublish":287770}</instrumentation_metadata>
+<kb_category display_value="Data Types">7deb05a08389d710b4397f29feaad35c</kb_category>
+<kb_knowledge_base display_value="Permission Slip Help">bf99cd2c8349d710b4397f29feaad35c</kb_knowledge_base>
+<latest>true</latest>
+<latest_aqi display_value=""/>
+<markdown/>
+<meta/>
+<meta_description>Health data is any information about a person's physical or mental health. Examples: Nurse visit notes</meta_description>
+<number>KB0010004</number>
+<ownership_group display_value=""/>
+<published>2026-12-05</published>
+<rating/>
+<replacement_article display_value=""/>
+<retired/>
+<revised_by display_value=""/>
+<roles/>
+<scheduled_publish_date/>
+<short_description>What counts as health data?</short_description>
+<source display_value=""/>
+<summary display_value="KB0010004">8fbd49648389d710b4397f29feaad368</summary>
+<sys_class_name>kb_knowledge</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 21:22:49</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>11cc4de08389d710b4397f29feaad3f5</sys_id>
+<sys_mod_count>3</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-05 21:23:24</sys_updated_on>
+<sys_view_count>6</sys_view_count>
+<taxonomy_topic display_value=""/>
+<text><![CDATA[<p>Health data is any information about a person&#39;s physical or mental health.</p><p><strong>Examples:</strong></p><ul><li>Nurse visit notes and medication lists</li><li>Allergy and dietary records</li><li>Counseling or wellness check notes</li><li>Doctor&#39;s notes, accommodation plans, injury reports</li></ul><p><strong>Why it matters:</strong> if an AI tool will touch any health data, tick <em>Touches health data</em> on your
+    request. Your request goes straight to <strong>High</strong> risk and the AI Review Board reviews it, whatever else
+    you answer.</p><p><strong>Not sure?</strong> Tick the box. A reviewer can tell you if it isn&#39;t needed.</p>]]></text>
+<topic>General</topic>
+<use_count>0</use_count>
+<valid_to>2100-01-01</valid_to>
+<version display_value="1.0">23dd01a48389d710b4397f29feaad379</version>
+<view_as_allowed>true</view_as_allowed>
+<wiki/>
+<workflow_state>published</workflow_state>
+</kb_knowledge>
+</unload>

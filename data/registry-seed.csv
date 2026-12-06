@@ -1,0 +1,6 @@
+name,vendor,owner_email,risk_tier,status,approved_date,next_review_date,approved_data_types
+SummarizePro,Brightline Labs,penny.fieldtrip@example.com,low,active,2026-03-02,2027-03-02,Internal documents
+MarketGen,Copperleaf AI,rex.recess@example.com,medium,active,2025-11-10,2026-11-10,Internal data; public marketing copy
+CallNote AI,Harborview Systems,delores.tardy@example.com,high,active,2025-09-15,2026-09-15,Customer call notes (no health data)
+Lesson Planner Plus,Maple Desk,penny.fieldtrip@example.com,low,active,2026-06-01,2027-06-01,Internal documents
+Parent Note Drafter,Quillstone,delores.tardy@example.com,medium,active,2025-10-20,2026-10-20,Internal data; parent contact names
