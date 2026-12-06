@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_applicability_m2m_list">
+    <sys_ux_applicability_m2m_list action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <applicability display_value="Audience for app permission-slip-review">3d8fe8a88385d710b4397f29feaad3ec</applicability>
+        <list display_value="All">428f2ca88385d710b4397f29feaad37a</list>
+        <order>100</order>
+        <sys_class_name>sys_ux_applicability_m2m_list</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-05 19:10:52</sys_created_on>
+        <sys_id>828f2ca88385d710b4397f29feaad37e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Permission Slip" source="x_2225490_permis_0">c541a20083891710b4397f29feaad3c7</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Permission Slip">c541a20083891710b4397f29feaad3c7</sys_scope>
+        <sys_update_name>sys_ux_applicability_m2m_list_828f2ca88385d710b4397f29feaad37e</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-05 19:10:52</sys_updated_on>
+    </sys_ux_applicability_m2m_list>
+</record_update>

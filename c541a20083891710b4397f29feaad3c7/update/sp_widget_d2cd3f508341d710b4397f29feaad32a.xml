@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_widget">
+    <sp_widget action="INSERT_OR_UPDATE">
+        <category>custom</category>
+        <client_script><![CDATA[api.controller=function() {
+  /* widget controller */
+  var c = this;
+};]]></client_script>
+        <controller_as>c</controller_as>
+        <css>.ps-journey-title { margin-bottom: 12px; }&#13;
+.ps-steps { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 8px; }&#13;
+.ps-steps li { flex: 1 1 120px; text-align: center; padding: 10px 4px 4px; border-top: 4px solid #E5E0EE; }&#13;
+.ps-dot { display: inline-flex; align-items: center; justify-content: center;&#13;
+  &#13;
+width: 32px; height: 32px; border-radius: 50%; background: #E5E0EE; color: #5B6475; font-weight: 700; }&#13;
+.ps-label { display: block; font-weight: 600; margin-top: 6px; color: #1A2233; }&#13;
+.ps-note { display: block; font-size: 12px; color: #5B6475; }&#13;
+.ps-steps li.done { border-top-color: #7838CB; }&#13;
+.ps-steps li.done .ps-dot { background: #7838CB; color: #FFFFFF; }&#13;
+.ps-steps li.current { border-top-color: #6EE7B7; }&#13;
+.ps-steps li.current .ps-dot { background: #6EE7B7; color: #1A2233; }&#13;
+.ps-steps li.bad { border-top-color: #B91C1C; }&#13;
+.ps-steps li.bad .ps-dot { background: #FCE4E4; color: #991B1B; }&#13;
+&#13;
+@media (max-width: 767px) {&#13;
+  .ps-steps { flex-direction: column; gap: 0; }&#13;
+  .ps-steps li { flex: none; display: flex; align-items: center; gap: 12px; text-align: left;&#13;
+    border-top: 0; border-left: 4px solid #E5E0EE; padding: 8px 0 8px 12px; }&#13;
+  .ps-steps li.done { border-left-color: #7838CB; }&#13;
+  .ps-steps li.current { border-left-color: #6EE7B7; }&#13;
+  .ps-steps li.bad { border-left-color: #B91C1C; }&#13;
+  .ps-dot { flex-shrink: 0; }&#13;
+  .ps-label { margin-top: 0; }&#13;
+  .ps-note { margin-left: auto; text-align: right; }&#13;
+}</css>
+        <data_table>sp_instance</data_table>
+        <demo_data/>
+        <description>Shows a request's progress through the 5 approval steps.</description>
+        <docs/>
+        <field_list/>
+        <has_preview>false</has_preview>
+        <id>ps-approval-journey</id>
+        <internal>false</internal>
+        <link><![CDATA[function link(scope, element, attrs, controller) {
+  
+}]]></link>
+        <name>Approval Journey</name>
+        <option_schema/>
+        <public>false</public>
+        <roles/>
+        <script><![CDATA[(function() {
+
+    var REQ = 'x_2225490_permis_0_ai_tool_request';
+
+    var DEC = 'x_2225490_permis_0_review_decision';
+
+    var REG = 'x_2225490_permis_0_ai_tool_registry';
+
+    // Use the request in the URL if there is one, otherwise the user's newest request
+
+    var req = new GlideRecordSecure(REQ);
+
+    var reqId = $sp.getParameter('sys_id');
+
+    data.found = false;
+
+    if (reqId && req.get(reqId)) {
+
+        data.found = true;
+
+    } else {
+
+        req = new GlideRecordSecure(REQ);
+
+        req.addQuery('opened_by', gs.getUserID());
+
+        req.orderByDesc('sys_created_on');
+
+        req.setLimit(1);
+
+        req.query();
+
+        data.found = req.next();
+
+    }
+
+    if (!data.found) return;
+
+    data.number = req.getValue('number');
+
+    data.tool = req.getDisplayValue('tool_name');
+
+    data.tier = req.getDisplayValue('risk_tier');
+
+    var approval = req.getValue('approval');
+
+    // Newest Review Decision for this request
+
+    var dec = new GlideRecordSecure(DEC);
+
+    dec.addQuery('request', req.getUniqueValue());
+
+    dec.orderByDesc('sys_created_on');
+
+    dec.setLimit(1);
+
+    dec.query();
+
+    var hasDecision = dec.next();
+
+    data.decision = hasDecision ? dec.getDisplayValue('decision') : '';
+
+    var rejected = hasDecision && dec.getValue('decision') == 'rejected';
+
+    // Did it reach the registry?
+
+    var reg = new GlideRecordSecure(REG);
+
+    reg.addQuery('source_request', req.getUniqueValue());
+
+    reg.setLimit(1);
+
+    reg.query();
+
+    var inRegistry = reg.hasNext();
+
+    var reviewNote = 'Not started';
+
+    if (data.tier == 'Low') reviewNote = 'Auto-approved';
+
+    else if (hasDecision) reviewNote = 'Reviewed';
+
+    else if (approval == 'requested') reviewNote = 'Waiting on reviewer';
+
+    data.steps = [
+
+        {
+            label: 'Request',
+            note: data.number,
+            done: true
+        },
+
+        {
+            label: 'Risk assessment',
+            note: data.tier ? data.tier + ' risk' : 'Scoring',
+            done: !!data.tier
+        },
+
+        {
+            label: 'Review',
+            note: reviewNote,
+            done: hasDecision
+        },
+
+        {
+            label: 'Decision',
+            note: data.decision || 'Pending',
+            done: hasDecision,
+            bad: rejected
+        },
+
+        {
+            label: 'Registry',
+            note: inRegistry ? 'Added' : (rejected ? 'Not added' : 'Pending'),
+
+            done: inRegistry,
+            bad: rejected
+        }
+
+    ];
+
+    // The first step that isn't finished is the current one
+
+    for (var i = 0; i < data.steps.length; i++) {
+
+        if (!data.steps[i].done && !data.steps[i].bad) {
+            data.steps[i].current = true;
+            break;
+        }
+
+    }
+})();]]></script>
+        <servicenow>false</servicenow>
+        <sys_class_name>sp_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-05 15:38:21</sys_created_on>
+        <sys_id>d2cd3f508341d710b4397f29feaad32a</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Approval Journey</sys_name>
+        <sys_package display_value="Permission Slip" source="x_2225490_permis_0">c541a20083891710b4397f29feaad3c7</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Permission Slip">c541a20083891710b4397f29feaad3c7</sys_scope>
+        <sys_update_name>sp_widget_d2cd3f508341d710b4397f29feaad32a</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-06 17:59:36</sys_updated_on>
+        <template><![CDATA[<div class="panel panel-default ps-journey">
+  
+<div class="panel-heading"><h3 class="panel-title">Approval Journey</h3></div>
+  
+<div class="panel-body">
+    
+<p ng-if="!c.data.found">You haven't asked for a tool yet. Start with Request a Slip.</p>
+    
+<div ng-if="c.data.found">
+      
+<p class="ps-journey-title"><strong>{{c.data.tool}}</strong> &middot; {{c.data.number}}</p>
+      
+<ol class="ps-steps">
+        
+<li ng-repeat="s in c.data.steps"
+            
+ng-class="{'done': s.done && !s.bad, 'current': s.current, 'bad': s.bad}">
+          
+<span class="ps-dot">{{$index + 1}}</span>
+          
+<span class="ps-label">{{s.label}}</span>
+          
+<span class="ps-note">{{s.note}}</span>
+        
+</li>
+      
+</ol>
+    
+</div>
+  
+</div>
+</div>]]></template>
+    </sp_widget>
+</record_update>

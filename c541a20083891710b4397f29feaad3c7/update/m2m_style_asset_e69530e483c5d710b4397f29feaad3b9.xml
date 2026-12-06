@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="m2m_style_asset">
+    <m2m_style_asset action="INSERT_OR_UPDATE">
+        <asset display_value="Open Sans">c69aa99853546010b846ddeeff7b1256</asset>
+        <properties>{
+  "font-style": "normal",
+  "font-weight": "700"
+}</properties>
+        <style display_value="Typography">5e95fca483c5d710b4397f29feaad3fe</style>
+        <sys_class_name>m2m_style_asset</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-05 19:37:23</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>e69530e483c5d710b4397f29feaad3b9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="Permission Slip" source="x_2225490_permis_0">c541a20083891710b4397f29feaad3c7</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Permission Slip">c541a20083891710b4397f29feaad3c7</sys_scope>
+        <sys_update_name>m2m_style_asset_e69530e483c5d710b4397f29feaad3b9</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-05 19:37:23</sys_updated_on>
+    </m2m_style_asset>
+</record_update>

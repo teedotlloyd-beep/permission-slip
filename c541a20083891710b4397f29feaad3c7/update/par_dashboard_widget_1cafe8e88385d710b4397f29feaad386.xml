@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget">
+    <par_dashboard_widget action="INSERT_OR_UPDATE">
+        <canvas display_value="">fb9fe8e88385d710b4397f29feaad334</canvas>
+        <component display_value="Single score">d24d53f60350de7a652caf3188a46ed2</component>
+        <component_props>{"scoreSize":"md","headingPosition":"top","sparklineStyle":"area","showScoreDate":false,"useRelativeScoreTime":false,"showScoreUpdateTime":true,"enableRealTimeUpdate":false,"showZero":true,"colorConfig":{"type":"default"},"dataSources":[{"isDatabaseView":false,"allowRealTime":true,"label":"AI Tool Registry","sourceType":"table","tableOrViewName":"x_2225490_permis_0_ai_tool_registry","filterQuery":"status=under_review","preferredVisualizations":["d24d53f60350de7a652caf3188a46ed2"],"id":"dGFibGV4XzIyMjU0OTBfcGVybWlzXzBfYWlfdG9vbF9yZWdpc3RyeTE3OTY0OTg0OTEwMzc=","dataCategories":["trend","group","simple"]}],"showHeader":true,"showTotalAggregate":false,"showSubAggregate":false,"showFirstGroupAggregate":false,"showSecondGroupAggregate":false,"wrapTitle":false,"showHeaderSeparator":false,"headerTitle":"Tools Under Review","showBorder":true,"bareBorder":false,"showDataPassthrough":false,"metrics":[{"dataSource":"dGFibGV4XzIyMjU0OTBfcGVybWlzXzBfYWlfdG9vbF9yZWdpc3RyeTE3OTY0OTg0OTEwMzc=","id":"ZEdGaWJHVjRYekl5TWpVME9UQmZjR1Z5Yldselh6QmZZV2xmZEc5dmJGOXlaV2RwYzNSeWVURTNPVFkwT1RnME9URXdNemM9MTc5NjQ5ODQ5MzMyNA==","aggregateFunction":"COUNT","numberFormat":{"customFormat":false},"axisId":"primary"}],"groupBy":null,"sortBy":"value","sortByOrder":"desc","trendBy":null,"showChange":false,"showChangePercentage":false,"showTarget":false,"showForecast":false,"showForecastRange":false,"showTrend":false,"showConfidenceBand":false,"showGapPercentage":false,"showSparkline":false,"showMetricLabel":false,"showThreshold":false,"showComment":false,"followFilters":true,"showFilterIcon":true,"enableDrilldown":true,"showMaximumRange":false,"applyDateRange":false,"numberOfPeriods":3,"showAbsolutePeriod":false,"scoreType":null,"showChangeFrom":false,"period":"M","dateFormat":"default","hideMatrixAggregate":false,"newReporting":false,"filterConfigurations":[],"noDebounce":"","contextMenuActions":[],"autoAggregatePeriods":false,"userInfo":"@context.session.user","enableAddZerosAtApi":true,"emptyStateHeadingLevel":3,"scoreAlignment":"start","emptyStateAlignment":"vertical-centered","emptyStateHeading":"No data available.","showAdditionalGroupBySelector":false,"cacheExpirationTime":0,"showLoadingIndicator":false,"useDataCache":false,"showFilterAsSeparateSeries":false,"showCacheTime":true,"hideDevSettings":false,"allowAdditionalGroupByPerMetric":false,"showDataTable":false,"configPropModifiers":{},"enableCustomEmptyState":false,"lineClamp":1,"allowChangeDateRange":false,"showExportOptions":true,"scoreIcon":"","showRefresh":true,"iconStyle":"background","colors":{},"useCurrentDateForEnd":false,"enableClickAndStay":false,"showDateRangeByDefault":false,"wrapElements":false,"additionalGroupByConfig":[],"emptyStateContent":"There are no scores available for the selected criteria. Contact your admin for more info.","emptyStateIllustration":"no-data","headerTitleAlignment":"start","headingLevel":2,"componentId":"48cpn0xl","filterPerMetric":[],"configVersion":"23.0.0-ci-SNAPSHOT"}</component_props>
+        <h>9</h>
+        <name/>
+        <required_translations>[{"comment":"","message":"AI Tool Registry","code":"PAR_DASHBOARD.fb9fe8e88385d710b4397f29feaad334.1cafe8e88385d710b4397f29feaad386"},{"comment":"","message":"Tools Under Review","code":"PAR_DASHBOARD.fb9fe8e88385d710b4397f29feaad334.1cafe8e88385d710b4397f29feaad386"},{"comment":"","message":"No data available.","code":"PAR_DASHBOARD.fb9fe8e88385d710b4397f29feaad334.1cafe8e88385d710b4397f29feaad386"},{"comment":"","message":"There are no scores available for the selected criteria. Contact your admin for more info.","code":"PAR_DASHBOARD.fb9fe8e88385d710b4397f29feaad334.1cafe8e88385d710b4397f29feaad386"}]</required_translations>
+        <stored_component/>
+        <sys_class_name>par_dashboard_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-05 19:11:17</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>1cafe8e88385d710b4397f29feaad386</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="Permission Slip" source="x_2225490_permis_0">c541a20083891710b4397f29feaad3c7</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Permission Slip">c541a20083891710b4397f29feaad3c7</sys_scope>
+        <sys_update_name>par_dashboard_widget_1cafe8e88385d710b4397f29feaad386</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-05 19:21:37</sys_updated_on>
+        <visualization/>
+        <w>16</w>
+        <widget_props>{"filterPerMetric":[],"headerTitle":"Tools Under Review","enableRealTimeUpdate":false}</widget_props>
+        <x>32</x>
+        <y>3</y>
+    </par_dashboard_widget>
+</record_update>

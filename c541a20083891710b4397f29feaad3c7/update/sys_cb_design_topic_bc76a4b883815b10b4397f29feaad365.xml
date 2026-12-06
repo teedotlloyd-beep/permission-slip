@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_cb_design_topic">
+    <sys_cb_design_topic action="INSERT_OR_UPDATE">
+        <compiled_topic display_value="_PRVW__7abb154b9bae44aebf87024c835ff49c">3876a4b883815b10b4397f29feaad360</compiled_topic>
+        <design_definition>{"type":"FlowTopic","triggers":[{"type":"Trigger","name":"7de759fba27d4e119738e3ceb59f9b02","triggerType":"request","applicability":{"type":"Applicability","mode":"script","value":"true"},"id":"7de759fba27d4e119738e3ceb59f9b02"}],"goals":[{"name":"primary","trigger_id":"7de759fba27d4e119738e3ceb59f9b02","nodes":[{"type":"StartGoal","goal_id":"primary","greeting_msg":{"type":"String","mode":"string","value":""},"id":"1825709e903443a3b57bba1ee4c8df4e","name":"Start","expert_mode":false},{"type":"TerminateGoal","goal_id":"primary","confirmation_msg":{"type":"String","mode":"string","value":""},"id":"b37867b132384ed1a72f81a8525e385e","name":"End","expert_mode":false},{"type":"TextOutputPrompt","value":[{"type":"String","mode":"string","value":"gs.getMessageLang(\"Each request earns risk points. Health data, customer data, decisions about people and outside audiences add points. Low is approved right away, Medium goes to your manager, and High goes to the AI Review Board.\", vaContext.getRequesterLang())"}],"request_feedback":true,"isCollapsible":true,"id":"8f20dac6e0c04acb80754d2dc4be155b","name":"Text Explainer","goal_id":"primary","applicability":{"type":"Applicability","mode":"script","value":"true"},"expert_mode":false,"secure":false},{"type":"LinkOutputPrompt","header":{"type":"String","mode":"string","value":"gs.getMessageLang(\"Read the full rules:\", vaContext.getRequesterLang())"},"label":{"type":"String","mode":"string","value":"gs.getMessageLang(\"How Risk Tiers Work\", vaContext.getRequesterLang())"},"url":{"type":"String","mode":"string","value":"/ps?id=kb_article&amp;sysparm_article=KB0010006"},"link_type":"single","multi_link_script":"","id":"47f2fb0027ed48cbb2975c90d6aba330","name":"Tier article:","goal_id":"primary","applicability":{"type":"Applicability","mode":"script","value":"true"},"expert_mode":false}],"edges":[{"type":"Edge","source_node_id":"1825709e903443a3b57bba1ee4c8df4e","target_node_id":"8f20dac6e0c04acb80754d2dc4be155b","id":"1fa7b783b85148b596d5c9a679f0c830"},{"type":"Edge","source_node_id":"8f20dac6e0c04acb80754d2dc4be155b","target_node_id":"47f2fb0027ed48cbb2975c90d6aba330","id":"702852ac67b04194a66188ba90311f7d"},{"type":"Edge","source_node_id":"47f2fb0027ed48cbb2975c90d6aba330","target_node_id":"b37867b132384ed1a72f81a8525e385e","id":"d5d2da5503944ea78b59ec0abce48c1d"}],"id":"primary"}],"script_variables":[],"glide_variables":[{"type":"Reference","table":"sys_user","auto_select":false,"id":"current-user","name":"user","formatType":"text","secure":false,"sensitive":false,"aiInput":false,"list":false}],"applicability":{"type":"Applicability","mode":"script","value":"true"},"roles":[],"scope":"c541a20083891710b4397f29feaad3c7","domain":"global","topic_type":"STANDARD","channels":[],"dialog_acts_enabled":false,"id":"4306e87883815b10b4397f29feaad33a","name":"_PRVW__7abb154b9bae44aebf87024c835ff49c","key_phrases":["tier","risk","score","points"],"nlu_provider":"","nlu_model":"","nlu_model_label":"","nlu_intent":"","nlu_intent_label":"","flexible_conversation_switching":false,"autopilot_topic":false,"design_categories":[],"triggerable_by_notification":false,"description":"Explains how risk tiers work and links the full rules.","model_type":"nlu_keyword","foundational":false,"modify_confirmation_enabled":false,"context_profiles":[],"title":"Chappy - Which Tier","library":false,"csTopicId":"7a6664b883815b10b4397f29feaad30f","readOnly":false,"nluMapping":"[]"}</design_definition>
+        <design_topic_id>4306e87883815b10b4397f29feaad33a</design_topic_id>
+        <graph>{
+  "graph_api_version": "1.0.84",
+  "goals": {
+    "primary": {
+      "id": "primary",
+      "trigger": {
+        "type": "primary"
+      },
+      "name": "primary",
+      "applicability": "",
+      "description": "",
+      "nodes": {
+        "1825709e903443a3b57bba1ee4c8df4e": {
+          "id": "1825709e903443a3b57bba1ee4c8df4e",
+          "stepType": "Start",
+          "name": "Start",
+          "greetingResponse": {
+            "mode": "simple",
+            "value": ""
+          }
+        },
+        "b37867b132384ed1a72f81a8525e385e": {
+          "id": "b37867b132384ed1a72f81a8525e385e",
+          "stepType": "TerminateGoal",
+          "name": "End",
+          "confirmationMessage": {
+            "mode": "simple",
+            "value": ""
+          }
+        },
+        "8f20dac6e0c04acb80754d2dc4be155b": {
+          "id": "8f20dac6e0c04acb80754d2dc4be155b",
+          "stepType": "TextOutput",
+          "name": "Text Explainer",
+          "secure": false,
+          "value": [
+            {
+              "value": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "text": "Each request earns risk points. Health data, customer data, decisions about people and outside audiences add points. Low is approved right away, Medium goes to your manager, and High goes to the AI Review Board."
+                    }
+                  ]
+                }
+              ],
+              "mode": "simple",
+              "_key": "c361502105b2449ea2226baf7b57d9a2"
+            }
+          ],
+          "isCollapsible": true,
+          "requestFeedback": true,
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          }
+        },
+        "47f2fb0027ed48cbb2975c90d6aba330": {
+          "id": "47f2fb0027ed48cbb2975c90d6aba330",
+          "stepType": "LinkOutput",
+          "name": "Tier article:",
+          "url": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "/ps?id=kb_article&amp;sysparm_article=KB0010006"
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          },
+          "label": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "How Risk Tiers Work"
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          },
+          "header": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Read the full rules:"
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          },
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "linkType": "single",
+          "introMsg": {
+            "value": "",
+            "mode": "simple"
+          },
+          "listOfLinks": ""
+        }
+      },
+      "edges": [
+        {
+          "id": "1fa7b783b85148b596d5c9a679f0c830",
+          "edgeType": "Edge",
+          "source": "1825709e903443a3b57bba1ee4c8df4e",
+          "target": "8f20dac6e0c04acb80754d2dc4be155b",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "702852ac67b04194a66188ba90311f7d",
+          "edgeType": "Edge",
+          "source": "8f20dac6e0c04acb80754d2dc4be155b",
+          "target": "47f2fb0027ed48cbb2975c90d6aba330",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "d5d2da5503944ea78b59ec0abce48c1d",
+          "edgeType": "Edge",
+          "source": "47f2fb0027ed48cbb2975c90d6aba330",
+          "target": "b37867b132384ed1a72f81a8525e385e",
+          "sourcePort": "",
+          "targetPort": ""
+        }
+      ]
+    }
+  },
+  "variables": {
+    "current-user": {
+      "category": "vaInputs",
+      "id": "current-user",
+      "label": "User",
+      "name": "user",
+      "table": "sys_user",
+      "varType": "reference"
+    }
+  }
+}</graph>
+        <name>_PRVW__7abb154b9bae44aebf87024c835ff49c</name>
+        <sys_class_name>sys_cb_design_topic</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-06 13:09:40</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>bc76a4b883815b10b4397f29feaad365</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>FlowTopic</sys_name>
+        <sys_package display_value="Permission Slip" source="x_2225490_permis_0">c541a20083891710b4397f29feaad3c7</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Permission Slip">c541a20083891710b4397f29feaad3c7</sys_scope>
+        <sys_update_name>sys_cb_design_topic_bc76a4b883815b10b4397f29feaad365</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-06 13:09:40</sys_updated_on>
+        <type>FlowTopic</type>
+    </sys_cb_design_topic>
+</record_update>

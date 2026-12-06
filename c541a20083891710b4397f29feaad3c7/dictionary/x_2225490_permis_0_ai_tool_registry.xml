@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="af3922cc83891710b4397f29feaad3ce" label="AI Tool Registry" max_length="40" name="x_2225490_permis_0_ai_tool_registry" text_index="true" type="collection">
+        <element label="Next review date" max_length="40" name="next_review_date" type="glide_date"/>
+        <element label="Vendor" max_length="40" name="vendor" type="string"/>
+        <element label="Owner" max_length="32" name="owner" reference="sys_user" type="reference"/>
+        <element choice="1" label="Risk tier" max_length="40" name="risk_tier" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="High" sequence="2" value="high"/>
+                <element inactive_on_update="false" label="Low" sequence="0" value="low"/>
+                <element inactive_on_update="false" label="Medium" sequence="1" value="medium"/>
+            </choice>
+        </element>
+        <element label="Source request" max_length="32" name="source_request" reference="x_2225490_permis_0_ai_tool_request" type="reference"/>
+        <element label="Name" max_length="100" name="name" type="string"/>
+        <element label="Approved date" max_length="40" name="approved_date" type="glide_date"/>
+        <element choice="3" default="active" label="Status" max_length="255" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Under review" sequence="1" value="under_review"/>
+                <element inactive_on_update="false" label="Active" sequence="0" value="active"/>
+                <element inactive_on_update="false" label="Retired" sequence="2" value="retired"/>
+            </choice>
+        </element>
+        <element label="Approved data types" max_length="255" name="approved_data_types" type="string"/>
+        <index name="index">
+            <element name="owner"/>
+        </index>
+        <index name="index2">
+            <element name="source_request"/>
+        </index>
+    </element>
+</database>

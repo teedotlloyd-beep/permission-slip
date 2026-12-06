@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_message">
+    <sys_ui_message action="INSERT_OR_UPDATE">
+        <application>Virtual Agent</application>
+        <code/>
+        <commented_message/>
+        <key>each request earns risk points. health data, customer data, decisions about people and outside audiences add points. low is approved right away, medium goes to your manager, and high goes to the ai review board.</key>
+        <language>en</language>
+        <message>Each request earns risk points. Health data, customer data, decisions about people and outside audiences add points. Low is approved right away, Medium goes to your manager, and High goes to the AI Review Board.</message>
+        <sys_class_name>sys_ui_message</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-06 13:09:32</sys_created_on>
+        <sys_id>3a6624b883815b10b4397f29feaad3f3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>each request earns risk points. health data, customer data, decisions about people and outside audiences add points. low is approved right away, medium goes to your manager, and high goes to the ai review board.</sys_name>
+        <sys_package display_value="Permission Slip" source="x_2225490_permis_0">c541a20083891710b4397f29feaad3c7</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Permission Slip">c541a20083891710b4397f29feaad3c7</sys_scope>
+        <sys_update_name>sys_ui_message_3a6624b883815b10b4397f29feaad3f3</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-06 13:09:32</sys_updated_on>
+    </sys_ui_message>
+</record_update>

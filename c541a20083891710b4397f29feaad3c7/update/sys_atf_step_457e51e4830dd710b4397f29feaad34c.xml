@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_atf_step">
+    <sys_atf_step action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <callable_outputs/>
+        <copied_from/>
+        <description/>
+        <display_name>Start topic</display_name>
+        <inputs/>
+        <inputs/>
+        <mugshots_cache_json/>
+        <notes/>
+        <order>1</order>
+        <step_config display_value="Start topic">06ebf46229220110fa9b4ca2fb4c9dc1</step_config>
+        <sys_class_name>sys_atf_step</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-05 22:35:52</sys_created_on>
+        <sys_id>457e51e4830dd710b4397f29feaad34c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Start topic</sys_name>
+        <sys_package display_value="Permission Slip" source="x_2225490_permis_0">c541a20083891710b4397f29feaad3c7</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Permission Slip">c541a20083891710b4397f29feaad3c7</sys_scope>
+        <sys_update_name>sys_atf_step_457e51e4830dd710b4397f29feaad34c</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-05 22:35:52</sys_updated_on>
+        <table/>
+        <test display_value="chappy_start_slip 12/5/2026, 5:35:45 PM">307e19a4830dd710b4397f29feaad3e2</test>
+        <timeout/>
+        <warning_message/>
+    </sys_atf_step>
+    <sys_variable_value action="delete_multiple" query="document_key=457e51e4830dd710b4397f29feaad34c"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_atf_step</document>
+        <document_key>457e51e4830dd710b4397f29feaad34c</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-05 22:35:52</sys_created_on>
+        <sys_id>4d7e51e4830dd710b4397f29feaad351</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-05 22:35:52</sys_updated_on>
+        <value>43ddd964830dd710b4397f29feaad39f</value>
+        <variable display_value="Topic ID">db7cbc6229220110fa9b4ca2fb4c9db9</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=457e51e4830dd710b4397f29feaad34c"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>topic_id</field>
+        <id>457e51e4830dd710b4397f29feaad34c</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-05 22:35:52</sys_created_on>
+        <sys_id>857e51e4830dd710b4397f29feaad353</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-05 22:35:52</sys_updated_on>
+        <table>var__m_atf_input_variable_06ebf46229220110fa9b4ca2fb4c9dc1</table>
+        <value>43ddd964830dd710b4397f29feaad39f</value>
+    </sys_element_mapping>
+</record_update>

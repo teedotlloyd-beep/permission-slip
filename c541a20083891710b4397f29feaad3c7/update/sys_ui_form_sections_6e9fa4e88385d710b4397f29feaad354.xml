@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_form_sections form_id="6e9fa4e88385d710b4397f29feaad354" sys_domain="global" table="x_2225490_permis_0_ai_tool_request" version="3">
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-05 19:11:10</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>629fe4e88385d710b4397f29feaad388</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_2225490_permis_0_ai_tool_request" name="x_2225490_permis_0_ai_tool_request" sys_domain="global" view="788f68a88185d71030166403a051faf9">6e9fa4e88385d710b4397f29feaad354</sys_ui_form>
+            <sys_ui_section caption="NULL" display_value="" name="x_2225490_permis_0_ai_tool_request" sys_domain="global" view="788f68a88185d71030166403a051faf9">229fe4e88385d710b4397f29feaad385</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-05 19:11:10</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-05 19:11:10</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>6a9fe4e88385d710b4397f29feaad3b3</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_2225490_permis_0_ai_tool_request" name="x_2225490_permis_0_ai_tool_request" sys_domain="global" view="788f68a88185d71030166403a051faf9">6e9fa4e88385d710b4397f29feaad354</sys_ui_form>
+            <sys_ui_section caption="Data and Impact" display_value="Data and Impact" name="x_2225490_permis_0_ai_tool_request" sys_domain="global" view="788f68a88185d71030166403a051faf9">aa9fe4e88385d710b4397f29feaad3b1</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-05 19:11:10</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-05 19:11:11</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>ee9fe4e88385d710b4397f29feaad3d4</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_2225490_permis_0_ai_tool_request" name="x_2225490_permis_0_ai_tool_request" sys_domain="global" view="788f68a88185d71030166403a051faf9">6e9fa4e88385d710b4397f29feaad354</sys_ui_form>
+            <sys_ui_section caption="Risk" display_value="Risk" name="x_2225490_permis_0_ai_tool_request" sys_domain="global" view="788f68a88185d71030166403a051faf9">229fe4e88385d710b4397f29feaad3d3</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-05 19:11:11</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form action="INSERT_OR_UPDATE">
+            <name>x_2225490_permis_0_ai_tool_request</name>
+            <roles/>
+            <sys_class_name>sys_ui_form</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-05 19:11:10</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>6e9fa4e88385d710b4397f29feaad354</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_2225490_permis_0_ai_tool_request</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Permission Slip" source="x_2225490_permis_0">c541a20083891710b4397f29feaad3c7</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Permission Slip">c541a20083891710b4397f29feaad3c7</sys_scope>
+            <sys_update_name>sys_ui_form_sections_6e9fa4e88385d710b4397f29feaad354</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-05 19:11:10</sys_updated_on>
+            <sys_user/>
+            <view display_value="Workspace Permission Slip Review Workspace 0" name="workspace-permission-slip-review-workspace-0">788f68a88185d71030166403a051faf9</view>
+            <view_name/>
+        </sys_ui_form>
+    </sys_ui_form_sections>
+</record_update>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_search_filter">
+    <sys_search_filter action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <ais_search_source display_value="AI Incident">2f8f20e88385d710b4397f29feaad3bd</ais_search_source>
+        <label>AI Incident</label>
+        <name>AI Incident</name>
+        <order>400</order>
+        <search_context_config display_value="Permission Slip Review Workspace AI Search Configuration">708f68a8a085d710a799cec51dd151fb</search_context_config>
+        <sys_class_name>sys_search_filter</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-05 19:10:58</sys_created_on>
+        <sys_id>338f20e88385d710b4397f29feaad3c8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>AI Incident</sys_name>
+        <sys_package display_value="Permission Slip" source="x_2225490_permis_0">c541a20083891710b4397f29feaad3c7</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Permission Slip">c541a20083891710b4397f29feaad3c7</sys_scope>
+        <sys_update_name>sys_search_filter_338f20e88385d710b4397f29feaad3c8</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-05 19:10:58</sys_updated_on>
+    </sys_search_filter>
+</record_update>

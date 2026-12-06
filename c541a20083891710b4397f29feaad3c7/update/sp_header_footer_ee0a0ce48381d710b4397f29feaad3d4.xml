@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_header_footer">
+    <sp_header_footer action="INSERT_OR_UPDATE">
+        <category>custom</category>
+        <client_script><![CDATA[api.controller=function() {
+  /* widget controller */
+  var c = this;
+};]]></client_script>
+        <controller_as>c</controller_as>
+        <css>.ps-footer { background: #35164F; color: #EDE4FA; padding: 28px 40px 18px; margin-top: 40px; }&#13;
+.ps-footer-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px;&#13;
+  &#13;
+max-width: 1140px; margin: 0 auto; }&#13;
+.ps-footer-brand { font-size: 20px; font-weight: 700; color: #FFFFFF; }&#13;
+.ps-footer-tag { color: #6EE7B7; font-weight: 600; }&#13;
+.ps-footer-links a { color: #EDE4FA; margin-left: 24px; font-weight: 600; }&#13;
+.ps-footer-links a:hover, .ps-footer-links a:focus { color: #6EE7B7; text-decoration: underline; }&#13;
+.ps-footer-small { max-width: 1140px; margin: 18px auto 0; padding-top: 12px;&#13;
+  &#13;
+border-top: 1px solid rgba(237,228,250,0.25); font-size: 12px; color: #BFA0F1; }&#13;
+&#13;
+@media (max-width: 767px) {&#13;
+  .ps-footer { padding: 24px 20px 16px; }&#13;
+  .ps-footer-inner { flex-direction: column; align-items: flex-start; }&#13;
+  .ps-footer-links { display: flex; flex-direction: column; gap: 4px; }&#13;
+  .ps-footer-links a { margin-left: 0; padding: 8px 0; }&#13;
+}</css>
+        <data_table>sp_instance</data_table>
+        <demo_data/>
+        <description/>
+        <docs/>
+        <field_list/>
+        <has_preview>false</has_preview>
+        <id>ps-footer</id>
+        <internal>false</internal>
+        <link><![CDATA[function link(scope, element, attrs, controller) {
+  
+}]]></link>
+        <name>Permission Slip Footer</name>
+        <option_schema/>
+        <public>false</public>
+        <roles/>
+        <script><![CDATA[(function() {
+
+    // Runs on the server: the current year for the copyright line
+
+    data.year = new GlideDateTime().getYearLocalTime();
+})();]]></script>
+        <servicenow>false</servicenow>
+        <static>false</static>
+        <sys_class_name>sp_header_footer</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-05 16:29:40</sys_created_on>
+        <sys_id>ee0a0ce48381d710b4397f29feaad3d4</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name>Permission Slip Footer</sys_name>
+        <sys_package display_value="Permission Slip" source="x_2225490_permis_0">c541a20083891710b4397f29feaad3c7</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Permission Slip">c541a20083891710b4397f29feaad3c7</sys_scope>
+        <sys_update_name>sp_header_footer_ee0a0ce48381d710b4397f29feaad3d4</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-06 17:54:04</sys_updated_on>
+        <template><![CDATA[<footer class="ps-footer">
+  
+<div class="ps-footer-inner">
+    
+<div>
+      
+<div class="ps-footer-brand">Permission Slip</div>
+      
+<div class="ps-footer-tag">Innovate responsibly.</div>
+    
+</div>
+    
+<nav class="ps-footer-links" aria-label="Footer">
+      
+<a href="?id=kb_home">Help Center</a>
+  
+<a href="?id=kb_article&sysparm_article=KB0010009">AI use guidelines</a>
+  
+<a href="?id=sc_cat_item&sys_id=8737d92883c9d710b4397f29feaad346">Report an AI issue</a>
+    
+</nav>
+  
+</div>
+  
+<div class="ps-footer-small">Every AI tool gets a permission slip before it goes to work. &copy; {{c.data.year}} Permission Slip</div>
+</footer>
+]]></template>
+    </sp_header_footer>
+</record_update>

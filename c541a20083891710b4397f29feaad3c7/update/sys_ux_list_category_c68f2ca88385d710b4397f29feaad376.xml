@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_list_category">
+    <sys_ux_list_category action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <configuration display_value="Permission Slip Review Workspace_menu_config">4e8f2ca88385d710b4397f29feaad32c</configuration>
+        <description/>
+        <order>400</order>
+        <sys_class_name>sys_ux_list_category</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-05 19:10:52</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>c68f2ca88385d710b4397f29feaad376</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>AI Incident</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Permission Slip" source="x_2225490_permis_0">c541a20083891710b4397f29feaad3c7</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Permission Slip">c541a20083891710b4397f29feaad3c7</sys_scope>
+        <sys_update_name>sys_ux_list_category_c68f2ca88385d710b4397f29feaad376</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-05 19:10:52</sys_updated_on>
+        <title>AI Incident</title>
+    </sys_ux_list_category>
+</record_update>

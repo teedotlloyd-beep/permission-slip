@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_embedded_tour_guide">
+    <sys_embedded_tour_guide action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <additional_parameters/>
+        <autolaunch_order>0</autolaunch_order>
+        <context>ps?id=ps_index&amp;gtd_portal_title=Permission Slip&amp;gtd_page_title=Permission Slip Home</context>
+        <description/>
+        <has_concl>true</has_concl>
+        <has_intro>true</has_intro>
+        <name>Your first Permission Slip</name>
+        <options/>
+        <roles>x_2225490_permis_0.requester</roles>
+        <route_parameters/>
+        <sn_created>false</sn_created>
+        <sp_page display_value="ps_index">8b766794838d9710b4397f29feaad3f6</sp_page>
+        <sp_portal display_value="Permission Slip">5c152bd0838d9710b4397f29feaad3a8</sp_portal>
+        <status>published</status>
+        <sys_class_name>sys_embedded_tour_guide</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-05 17:02:48</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>8a3294a483c1d710b4397f29feaad378</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name>Your first Permission Slip</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Permission Slip" source="x_2225490_permis_0">c541a20083891710b4397f29feaad3c7</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Permission Slip">c541a20083891710b4397f29feaad3c7</sys_scope>
+        <sys_update_name>sys_embedded_tour_guide_8a3294a483c1d710b4397f29feaad378</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-05 17:21:42</sys_updated_on>
+        <tour_id>TOUR0000052</tour_id>
+        <type>service_portal</type>
+    </sys_embedded_tour_guide>
+</record_update>

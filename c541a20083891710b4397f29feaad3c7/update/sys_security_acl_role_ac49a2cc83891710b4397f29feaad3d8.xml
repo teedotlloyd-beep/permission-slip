@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-04 14:45:44</sys_created_on>
+        <sys_id>ac49a2cc83891710b4397f29feaad3d8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_2225490_permis_0_ai_tool_registry.x_2225490_permis_0.reviewer</sys_name>
+        <sys_package display_value="Permission Slip" source="x_2225490_permis_0">c541a20083891710b4397f29feaad3c7</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Permission Slip">c541a20083891710b4397f29feaad3c7</sys_scope>
+        <sys_security_acl display_value="x_2225490_permis_0_ai_tool_registry">6849a2cc83891710b4397f29feaad39d</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_ac49a2cc83891710b4397f29feaad3d8</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-04 14:45:44</sys_updated_on>
+        <sys_user_role display_value="x_2225490_permis_0.reviewer" name="x_2225490_permis_0.reviewer">1941e20083891710b4397f29feaad333</sys_user_role>
+    </sys_security_acl_role>
+</record_update>

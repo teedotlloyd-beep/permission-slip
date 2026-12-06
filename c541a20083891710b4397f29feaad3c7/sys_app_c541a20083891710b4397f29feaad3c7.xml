@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_app">
+    <sys_app action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <can_edit_in_studio>true</can_edit_in_studio>
+        <enforce_license>log</enforce_license>
+        <guided_setup_guid/>
+        <hide_on_ui>false</hide_on_ui>
+        <ide_created>SNS</ide_created>
+        <installed_as_dependency>false</installed_as_dependency>
+        <js_level>es_latest</js_level>
+        <licensable>true</licensable>
+        <license/>
+        <license_category>none</license_category>
+        <license_definition/>
+        <license_model>none</license_model>
+        <logo>6d41e20083891710b4397f29feaad39f</logo>
+        <menu/>
+        <name>Permission Slip</name>
+        <package_json/>
+        <package_resolver_version>1.0.0</package_resolver_version>
+        <private>false</private>
+        <restrict_table_access>false</restrict_table_access>
+        <runtime_access_tracking>enforcing</runtime_access_tracking>
+        <scope>x_2225490_permis_0</scope>
+        <scoped_administration>false</scoped_administration>
+        <short_description>Employees request approval for AI tools. A risk rule sets the tier, a review board decides, and approved tools go into a registry.</short_description>
+        <sn_managed>false</sn_managed>
+        <source>x_2225490_permis_0</source>
+        <store_correlation_id/>
+        <store_url/>
+        <subscription_entitlement/>
+        <sys_class_name>sys_app</sys_class_name>
+        <sys_code/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-04 14:10:49</sys_created_on>
+        <sys_id>c541a20083891710b4397f29feaad3c7</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-06 16:56:28</sys_updated_on>
+        <template/>
+        <trackable>true</trackable>
+        <uninstall_blocked>false</uninstall_blocked>
+        <user_role/>
+        <vendor/>
+        <vendor_prefix/>
+        <version>1.0.0</version>
+    </sys_app>
+    <sys_translated_text action="delete_multiple" query="documentkey=c541a20083891710b4397f29feaad3c7"/>
+    <sys_attachment action="INSERT_OR_UPDATE">
+        <average_image_color/>
+        <chunk_size_bytes>700000</chunk_size_bytes>
+        <compressed>true</compressed>
+        <content_type>image/png</content_type>
+        <file_name>permission-slip-icon.png</file_name>
+        <hash>38124bc66ff29b1591418b624068ec55de4834da15a0d9729653c6293e8e2301</hash>
+        <image_height>140</image_height>
+        <image_width>140</image_width>
+        <size_bytes>8859</size_bytes>
+        <size_compressed>4626</size_compressed>
+        <state>available</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-04 14:10:51</sys_created_on>
+        <sys_id>6d41e20083891710b4397f29feaad39f</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-04 14:10:51</sys_updated_on>
+        <table_name>sys_app</table_name>
+        <table_sys_id>c541a20083891710b4397f29feaad3c7</table_sys_id>
+    </sys_attachment>
+    <sys_attachment_doc action="INSERT_OR_UPDATE">
+        <data>H4sIAAAAAAAA/w==</data>
+        <length>16</length>
+        <position>0</position>
+        <sys_attachment display_value="permission-slip-icon.png" sys_id="6d41e20083891710b4397f29feaad39f">6d41e20083891710b4397f29feaad39f</sys_attachment>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-04 14:10:51</sys_created_on>
+        <sys_id>ad41e20083891710b4397f29feaad39f</sys_id>
+    </sys_attachment_doc>
+    <sys_attachment_doc action="INSERT_OR_UPDATE">
+        <data>7Vh5OJR7+3/M2LIWGpOMhrJm9DC2kZFkbbFFWVqMWcwwZsbMWLMWSSGlQpGtkEoq6xHJeiqJ1EGiUCJbUiTS77GcTuc973u91++P33X9/nC7PI/7nvv+3J/vvXwvxNhaW4gKyQgBACBqZWlqD71jF74F+aFnQfV2IwBAhBIJJk4Lb09fb3fILAe9SUQtFgFYA6wOB4B8QP+SD3zRAHk5LXtZLHl5/93Ll80wWPA00NIlY91xRBIGS9ClYLSJWAKGoEMgYYg6RB2cO6hLJJL1IBR44jKc6hIcgfOPpBoEDofM5tKYDA7kB5QtB5guBrgz2b8GSC4G0BgebDKJRmZwNfywCzFIohaHOmiIjcNdNA87c8Gu0bZJBgXZ6Qvx2TQS0YDCZHsTuDSaN8GDvIXF8PCkMThcAoNItjINUA/wZhnQaCQDgjsOR6boEzBErKYeRpuM1ce44/SwGFCfhNXDEsnauqA+nU2mExbJUmksKovAhljYUACAp2+Z9/b/zJtAXAzU8NP6STr70GvC1Juvejd2MPYX+nVMQ0ApC8FZHsvOR7MoSz95LUIwWWQGmeQJ5SV4k7lkNifT669qcCKyiL5segCGQ6ZTNi7woeD/pcJb/llAEpXAoTqhu/2MZ4/C3JD2Ladnv6BVQhS73joN9F0eiv7U4LsPA564sswjAEVkemsQGFwqm8miETWIdIIviazBYjP9aKS/UwvY8HdXJpvmQWNgiEwGBXKFiu/hy/BiMP0ZXiQyh8imsRbxKTsWEdF/IqK5VBoHTaHRyWgCF1LIaDbZx5fM4aKZFDQB7QsdDU1gkNDehEA0leBHRhPZZAIXimOy0d5MEo1CW8QgL0FAybkLpdLw5jApXH+of9s9ID2TxIBYL6dmE+j07Uvlt2IQ6ZCF9AVq2O/LHTb+zx1eKKUGicAl/GxwMsfrnjwrx0J2aFJ91/rODZA9fCH2KpFA96BwqAQtHV0ii0DaA/wqyz1JOitVsOFDi/LcEXq87xe1uulhtZ0exjICVoK7+92TpMUXSTMWGw0dn0GjQFXxJAdAlDkL5COyIJ3A5iLlKXQyw4NLXYc4CQAwo+VzKC+tJJH+z5WEmkrzXppTmPi/0qVxaB4MAteXTQ7Y88ukLY7Wlv/VBbE0jT/h/v1Sgjq6ZDIRxGiCJBCjTdDUxeBAXTJGW89d052iTybp6RDZyy0//NegH/s/XIUlaLX/Bv3Xui/jlgRNyLyeoM7kP8sMcTDx3DcuUdtwFZaBiaLODE28s4lewlX9b7g/h2wZVvX5zfnbb0WLX1fkmhAjTQJCb05Iu1Rb5cZ9D1ZL/aLlxF3s5mFozKHJ5jLZh2kMCjN7cXaY2/9cTrQ5tB0cDz9ob6FMZE0NUAP04rDIxH3LFi0NbQ0QAFbrL0+PyvL0/JsL/WdDIbfVggvj8yzSGSaRxaOElHeGCYFHYfzgUZ64DDiMBwaTMn6XITRWg2upKjv2jd+ED+/hKAmAQvyCasctm/G8cDhopSkNruWHO/IKSYr95KuOtjXZAbFUX/gALqn410F2LG04egfUV+hNI9A5aHsmEzJsB+WkRbWgSxzU09TXxuroukCqPqTqauIWVdD0P6dSBZWXUqF/SbV0U/2ZcS90bmieQGdQkl9gkT6MZ/kccB4BuAnAmxwk5PXYFskn9UK70uQqztV0qKO7/c7MzhHpltIcxGYerD/J//urR4ZmcK7KOw2DkJBtJxHajpcHQu7vlK7UK03MdgL3gWIQD5Q4D88PXl44TCB8kTBKkVcMFOEX2szPw8tzbPAQjAfSILPkghsMBMANC9pGXiSICJdqtuvjjbAmuW782l/39KJR6oP2AzW/VhzuAYAkGKjJQUld5gl69tgxvtm8F3/55CU6vzUl7CWs+JMNjzH50/VthmYvJwc3tX+ZMU475tgAA1mHD3R/IeS778zZci7quqjtQ5Xhdq3DVxLxsy7d4ryn1WtPG2gVxAQM7v3mYNdbabEqc+Hmcxa9DKzIiqzIiqzIiqzIiqzIiqzIiqzI/wOZcjJuUkpYddAzGus31nIRVyHsw7855Rnb4S6Ofqt5eLIlwfSS4at62tY1mQEpX3tLBw1cDxxz22C1jq6YjHFPry8DPjyAPVn4tzS/+y4LU+DHwldGZW4iAAg3WJludwhIHe0+wnJ4gRL4OF6u1ykaeLZxTMJSadMJcwWxiNWya+0czsGslCRki/J86Y23w3Bp8S/yRa5qGZT0E5/fRuU78KuZK7wR3ojGxJqpZJwxVVDSPEu6Gxht6N/Z3bYNhrRkT/d0Hxmj+Iel/+jAl7+Xnrp0ZAw/PVIJyEeuNhH85dFPNPc9l37o4tp3Uz38DcLAgdrwlFT5tbITQFZcPvEskr/lMe63Tcc9m7/qffw9muJnitKwKFfuqFddI5Ns0pVPb77qC4wJsIp/r6oxVSbS9SbfxNUwN5xXZM3v/PaJ+EDDs0hlzXpModS7XbH4etxOHkuFb4J7r6VORpdHRleIPy+tf58D1eCUm7TOxRvvGxDOp+ht/QWBiZpTMuGGSP23UYl5V5BNQUE+qVIeF71fPmUU/o4V75ytGhf1OxgeH/adr+Rs8aHCNmBWUUWF5/aFgaMpWWizx5aVs/kViqUOjlTVILDDl8cguDAwkJzT4dfuBYTe3IFfc9rKeN5i+oHhxjXAm6Lp/rqT3uHRcNlLAjdzXu/bn1Rx1PGw8ZFkw13OwfSKYaKtEzeRy/njaiEQjsPLPdSjxM8d6z0Dgb2fzLmwW9Q+cF5gIKcoK1J/4KXAGzHUcEzA0PQhvQGdrne3uiW8B9JfpxYpdBZmmU9sBiEWSkl1avqFluNHFZx3m8POaoztMbeqwklqOmf7qcnyNSfnPRr2ftwnoi4enh5RzmoyOYJI6/zjgIBuj3INkn61POl+g53bwN6SpMzd7diDh7UFcqr33UFwm7K2PlSvdWE/iRzv2nkrSgpLeXkj70HfS3RR4WaqUJOC15k4n/njee4Kzi8/dZ7YeTLlYwiuNfZ5BSUuME3T0JnqWuxA8s6mCcVKfxUOz0BlRmO7LuKMuna7bp0KR4bXlX8usWvE5jfe56NdH8AqVfJfPNcWJ4XZ+C5etinIb5VEQekMnXmnTp5shQDc8jIFXo1Wft1nL3Xqgiu/53TMdb/ID+L3W1wONEe8UDgVI6W5blVhd6LALppGVq61oYjqxOfylqpcxNSoI5LxAQ5IE3teZceLr+dipoTyYZze/EnxDOGYUKJEglMyTxe+XeHLlKzxHx4WTyqry7P3sEbmxA4KyOhu8J4xHlwVk58v7XIqnc9tsDWgLEFydyHinfvLEM6axDPoolu9A0YaKVf3+FwbSPphEOIYfcLoOX8OouiyWWIZDtGx72kEuX5kwjrajAPrqNU/FEL+9qk2iNHxnnkW2g++040JhSN4O4ap3sXgie2ihzrKjDrIu2WMpkFhTP19WK2ruRR2HXxvMVMwLUQ0NLqhRf7aNfH4tBcfi9JdP7duO2SgliX+enbncT4FAzHFa6s6A/pSREOjGtreHw1xXevyw1FxLqOUE4Z/0/smVRomaO8WHvP++kZLdCaPuVFHz8Y9g/hnmz4UfZNouAK7r5t/dFz+oYuDQKGsHV+srnP0lVbYussFm6DBr/JWejaefioysM3he5Pxnq2y4+0Z3/uxH8UqlKn11rJeXYokkq3mrZpB+2oV6WntoI+XpzPu3hHLlXsVNf9BN3101qY403PUWt8vNHc1AnjT5qvKkvVU6usz85XL/yzyxOzm1nxfGieisN7RE0aUeBGo0rZVOy19Lnyyu1ayanwMZd7YY1B8CTts/1yfmr8NCBK3Ga2wsfka6lpPYyU9A0kiQrvDP4vsGa7INa9CsfjG+Fwee3GHNtpKIVGDa2VyKzd0H76Mmgwa7zXXv/SU714I3taNm7WfKrvVOi7wiVGz1wOTiNYzcplDRsGI2jh80jz+1fPoHp8pgwW7c3Vmr2z8yXTxUNR4GmxarUgPyWcebryjPw+ZkjxpgKd2OV4nkiOyqwUlLKmG71MH526IodIvR1T495WnuGVUC0pZUl38HWonet7qn5eLg21Mvp85dIux1zfkIVUKCT9RNiWlLoU8FrmLKnI4Tdaz4D7xZLzrpWPSuh/KytEZeJHWSNgO7czq1XtUQFNJIUhtPjvX4u2fNV/3+7dzqTMxltbSJQrsZ5nVVO6nNjHZjmew8ajzPgKvbxOHarEJYfs9EzZj+UWtZIIPdsZ8Z+ocFhIGAvCyAj2e5qXd6+oexe6IsLs28Lq7o7R8VfDIWdcA/Nyz1WvHVEC14LAr0ulVPn72GJIQQihW/Ivy097spPVb1h8v2PRQBDcpqRy8LdXWTSr15ljjmPT6Xh8bWQTgdEcD7958TgWULExfZ1o/ua1m1F4umnEAK8q3GcPvuDZYKtmnSE+M+J4jyhJV3Rbq80BImOHSP+t3rTcSxoliVEi+Wz+s+fzWXPHz8l17WV07ahhnQVrUSF3aic4/5KKFxwtu1Ro/Daz341zY1F9ggX2g8BHRLr8uOTHdt686b1XRsfEOn2H4kFNhzQ9izHzBZMC4je/guL3Y4xEzK6d5p4GvNqgYQH7ay78rLSmKrwzs+uYnHD86xWz97HZr/Vbd55ntmXOke6lzpjeCDIXPWk/nCpvJSyd/k3yvlCqJK3tRgNOuhcudY96w2H/30/NQyiHDk2HpfDg1di0s0s0tuFVCpj1BYPxHuZz3NjHVkl3pqFPPtjWZnlMdma/QFi7/EQH1yyiaVyfTp+JeXsC8RcdTEbWSu82pR1/YvK/Wrm8RSN/jAqV7y8UyQtDdHluvtgS8kq04TK/r/BBa732lCcweSZGtq7Nz0hAqrwY2SlI8B4zFGMX9llH9d9rvHYq3OfR91Rfl87c0lHPMskeGnE/sEXooaUUw0QIB20L7g1Qxb2allExzxKP7Or2fk/Ant0mmS8Qd0TsQZbqrSKP4eGLC/KSqE41nmiX7ynM/3Z96ZDMpJbOxt6Z0tkKqq0HJrLfny13whbmeOMrGUoAfQCBcH5CObykpUimZXKsGgI2PVGaJYvYU04bzHmGRIwnaF1/2WlmdczYZSuwsHBicedHxURIRwWNuwhk2eO1h0x+jZeX03UFXq0BnbvukvDIdBo8VsXGZ1r7TZPu5Qp000Ir69ELwejXwckr7bFPhpwn1JpfV6x5v/rLaL4Ln+SgNCb/wXQm+/3UCydaxV14dDlfZIIjlfzVvyT/Qc9md5Zi55a3N9fNSN4qMf2M9CpkQKt2EVQ+hBtUF77VjElBIIPm+oWjnpITCVEVLkPAsVE9pdbhznEUooqQRNBUR+ufm/VO1k0z+vSydGrBmKuXaqt238ppjwJAs3RtK4JMsA2V30HjmUhDPx3VI/lSJF7g1x+C+WSWjWDC1Pwz69CgoeMTgt6fVAZU9O+3SJDWRjT6Ern1t1Mzit0fCnyIceVuT3l7A3v+QT5W4460Tp9/vasq1jsxbsxZhTHYzlKviC/80qvjwSvW6kphXVfnVqSMdbbD4sJPqkYM1/WfevoHak/y2m9d4purKpjL9nm20W1SpzqgP1bK+wR3A8SRTxA5YjWKDXsyYaVu9hfJxXdhXK1vMptUirlWeXXsVf1u/J+Ia20EsfNIXOLdhcntsfcsoJUc5dnDn5HdTV36v9bmNAxeRtRgFIYWXms0bDHumHmhu/PbJC7/br4KGD8cbtJvMTX5rncK/M/cd2O/2yG7M507mbPWgwd6E0S8lnXJ6d3bc3//KEacm0FQ7Rpa6mDEzjtY7j2p8LZpmK0qNGejtOV3xdGtnGjCfvRdvmlZ57FXRjd8qD8z0TMN47+VMD18+iD+GaEt703HDYntdbnuld0mWWySfbWCxy00Trwm4bMBaoFvfOuxg7KRFnGE16nTB6SGqXN53ynGc//qkhCfhB/ClqAf6yJIyxb0xdrnNOyPxh2602N9LxhoKuN3OM6pJlZZ9J9F/KTb5geOur5ODQupmMyIjmuA5wFKy+zAyjyDShb/jPzxxQVy5m4yslXNzOq5V3tr3W+tmgib8kkDzJHAFSBZCN+QZKK2SDg8FUIBMte1j/XhsabDx2z7lv/2q/MsD+e5Hn2qRnKWU1eaFPxeszKxNC0zcjv4P+Xnr0ZsiAAA=</data>
+        <length>6156</length>
+        <position>1</position>
+        <sys_attachment display_value="permission-slip-icon.png" sys_id="6d41e20083891710b4397f29feaad39f">6d41e20083891710b4397f29feaad39f</sys_attachment>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-04 14:10:51</sys_created_on>
+        <sys_id>6141e20083891710b4397f29feaad3a0</sys_id>
+    </sys_attachment_doc>
+</record_update>

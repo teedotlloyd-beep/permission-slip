@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="1141be4c83c91710b4397f29feaad380" label="AI Incident" max_length="40" name="x_2225490_permis_0_ai_incident" text_index="true" type="collection">
+        <element choice="1" label="Severity" max_length="40" name="severity" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Low" sequence="0" value="low"/>
+                <element inactive_on_update="false" label="Medium" sequence="1" value="medium"/>
+                <element inactive_on_update="false" label="High" sequence="2" value="high"/>
+            </choice>
+        </element>
+        <element display="true" label="Short description" max_length="160" name="short_description" type="string"/>
+        <element default="javascript:gs.getUserID()" dynamic_default_value="90d1921e5f510100a9ad2572f2b477fe" label="Reported by" max_length="32" name="reported_by" reference="sys_user" type="reference" use_dynamic_default="true"/>
+        <element label="Tool" max_length="32" name="tool" reference="x_2225490_permis_0_ai_tool_registry" type="reference"/>
+        <element choice="3" default="new" label="Status" max_length="255" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Resolved" sequence="2" value="resolved"/>
+                <element inactive_on_update="false" label="New" sequence="0" value="new"/>
+                <element inactive_on_update="false" label="Investigating" sequence="1" value="investigating"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element label="What went wrong" max_length="1000" name="what_went_wrong" type="string"/>
+        <index name="index">
+            <element name="reported_by"/>
+        </index>
+        <index name="index2">
+            <element name="tool"/>
+        </index>
+    </element>
+</database>

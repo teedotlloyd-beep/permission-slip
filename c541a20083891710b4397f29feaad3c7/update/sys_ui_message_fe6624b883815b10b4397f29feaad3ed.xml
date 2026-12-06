@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_message">
+    <sys_ui_message action="INSERT_OR_UPDATE">
+        <application>Virtual Agent</application>
+        <code/>
+        <commented_message/>
+        <key>how risk tiers work</key>
+        <language>en</language>
+        <message>How Risk Tiers Work</message>
+        <sys_class_name>sys_ui_message</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-06 13:09:32</sys_created_on>
+        <sys_id>fe6624b883815b10b4397f29feaad3ed</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>how risk tiers work</sys_name>
+        <sys_package display_value="Permission Slip" source="x_2225490_permis_0">c541a20083891710b4397f29feaad3c7</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Permission Slip">c541a20083891710b4397f29feaad3c7</sys_scope>
+        <sys_update_name>sys_ui_message_fe6624b883815b10b4397f29feaad3ed</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-06 13:09:32</sys_updated_on>
+    </sys_ui_message>
+</record_update>

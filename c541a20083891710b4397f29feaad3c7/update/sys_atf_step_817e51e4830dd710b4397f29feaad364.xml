@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_atf_step">
+    <sys_atf_step action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <callable_outputs/>
+        <copied_from/>
+        <description>Expected Message: Start your permission slip here: - Request a Slip</description>
+        <display_name>Receive  Message</display_name>
+        <inputs/>
+        <inputs/>
+        <mugshots_cache_json/>
+        <notes/>
+        <order>3</order>
+        <step_config display_value="Receive  Message">b55a25624d220110fa9b4c739da9ee81</step_config>
+        <sys_class_name>sys_atf_step</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-05 22:35:52</sys_created_on>
+        <sys_id>817e51e4830dd710b4397f29feaad364</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Receive  Message</sys_name>
+        <sys_package display_value="Permission Slip" source="x_2225490_permis_0">c541a20083891710b4397f29feaad3c7</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Permission Slip">c541a20083891710b4397f29feaad3c7</sys_scope>
+        <sys_update_name>sys_atf_step_817e51e4830dd710b4397f29feaad364</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-05 22:35:52</sys_updated_on>
+        <table/>
+        <test display_value="chappy_start_slip 12/5/2026, 5:35:45 PM">307e19a4830dd710b4397f29feaad3e2</test>
+        <timeout/>
+        <warning_message/>
+    </sys_atf_step>
+    <sys_variable_value action="delete_multiple" query="document_key=817e51e4830dd710b4397f29feaad364"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_atf_step</document>
+        <document_key>817e51e4830dd710b4397f29feaad364</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-05 22:35:52</sys_created_on>
+        <sys_id>057e51e4830dd710b4397f29feaad37f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-05 22:35:52</sys_updated_on>
+        <value>2</value>
+        <variable display_value="Serial Number">1bc6e13b77831110c8616cf78c5a99d8</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_atf_step</document>
+        <document_key>817e51e4830dd710b4397f29feaad364</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-05 22:35:52</sys_created_on>
+        <sys_id>497e51e4830dd710b4397f29feaad37f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-05 22:35:52</sys_updated_on>
+        <value>Start your permission slip here: - Request a Slip</value>
+        <variable display_value="message">63dbe1e24d220110fa9b4c739da9ee36</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_atf_step</document>
+        <document_key>817e51e4830dd710b4397f29feaad364</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-05 22:35:52</sys_created_on>
+        <sys_id>cd7e51e4830dd710b4397f29feaad37e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-05 22:35:52</sys_updated_on>
+        <value>{{step['457e51e4830dd710b4397f29feaad34c'].conversation_id}}</value>
+        <variable display_value="Conversation ID">a93c29e24d220110fa9b4c739da9eeab</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=817e51e4830dd710b4397f29feaad364"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>conversation_id</field>
+        <id>817e51e4830dd710b4397f29feaad364</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-05 22:35:52</sys_created_on>
+        <sys_id>457e51e4830dd710b4397f29feaad380</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-05 22:35:52</sys_updated_on>
+        <table>var__m_atf_input_variable_b55a25624d220110fa9b4c739da9ee81</table>
+        <value>{{step['457e51e4830dd710b4397f29feaad34c'].conversation_id}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>message</field>
+        <id>817e51e4830dd710b4397f29feaad364</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-05 22:35:52</sys_created_on>
+        <sys_id>017e51e4830dd710b4397f29feaad380</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-05 22:35:52</sys_updated_on>
+        <table>var__m_atf_input_variable_b55a25624d220110fa9b4c739da9ee81</table>
+        <value>Start your permission slip here: - Request a Slip</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>serial_number</field>
+        <id>817e51e4830dd710b4397f29feaad364</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-05 22:35:52</sys_created_on>
+        <sys_id>897e51e4830dd710b4397f29feaad380</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-05 22:35:52</sys_updated_on>
+        <table>var__m_atf_input_variable_b55a25624d220110fa9b4c739da9ee81</table>
+        <value>2</value>
+    </sys_element_mapping>
+</record_update>

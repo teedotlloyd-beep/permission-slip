@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_view">
+    <sys_ui_view action="INSERT_OR_UPDATE">
+        <group/>
+        <hidden>false</hidden>
+        <name>workspace-permission-slip-review-workspace-0</name>
+        <roles/>
+        <sys_class_name>sys_ui_view</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-05 19:10:49</sys_created_on>
+        <sys_id>788f68a88185d71030166403a051faf9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Workspace Permission Slip Review Workspace 0</sys_name>
+        <sys_package display_value="Permission Slip" source="x_2225490_permis_0">c541a20083891710b4397f29feaad3c7</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Permission Slip">c541a20083891710b4397f29feaad3c7</sys_scope>
+        <sys_update_name>sys_ui_view_788f68a88185d71030166403a051faf9</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-05 19:10:49</sys_updated_on>
+        <title>Workspace Permission Slip Review Workspace 0</title>
+        <user/>
+    </sys_ui_view>
+</record_update>

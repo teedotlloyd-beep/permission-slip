@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_widget">
+    <sp_widget action="INSERT_OR_UPDATE">
+        <category>custom</category>
+        <client_script><![CDATA[api.controller = function() {
+
+    // Runs in the browser: show or hide the tier explanation without a page reload
+
+    var c = this;
+
+    c.showTiers = false;
+
+    c.toggleTiers = function() {
+
+        c.showTiers = !c.showTiers;
+
+    };
+};]]></client_script>
+        <controller_as>c</controller_as>
+        <css>.ps-chappy { display: flex; align-items: flex-end; gap: 16px; margin: 24px 0; flex-wrap: wrap; }&#13;
+.ps-chappy-img { height: 140px; }&#13;
+.ps-bubble { position: relative; flex: 1 1 320px; background: #FFFFFF; border: 2px solid #7838CB;&#13;
+  &#13;
+border-radius: 16px; padding: 16px 20px; }&#13;
+.ps-bubble:before { content: ''; position: absolute; left: -12px; bottom: 24px;&#13;
+  &#13;
+border-width: 10px 12px 10px 0; border-style: solid; border-color: transparent #7838CB transparent transparent; }&#13;
+.ps-bubble-hi { font-size: 18px; font-weight: 600; color: #35164F; margin: 0 0 12px; }&#13;
+.ps-bubble-actions .btn { margin: 0 8px 8px 0; }&#13;
+.ps-tiers { margin-top: 8px; border-top: 1px solid #EDE4FA; padding-top: 8px; }&#13;
+.ps-tiers p { margin: 6px 0; }&#13;
+.ps-badge { display: inline-block; min-width: 70px; text-align: center; font-weight: 700;&#13;
+  &#13;
+border-radius: 12px; padding: 2px 10px; margin-right: 8px; }&#13;
+.ps-low { color: #166534; background: #E1F5E9; }&#13;
+.ps-med { color: #92400E; background: #FFF1CF; }&#13;
+.ps-high { color: #991B1B; background: #FCE4E4; }&#13;
+.ps-points { font-size: 12px; color: #5B6475; }&#13;
+&#13;
+@media (max-width: 767px) {&#13;
+  .ps-chappy { flex-direction: column; align-items: center; gap: 4px; }&#13;
+  .ps-chappy-img { height: 100px; }&#13;
+  .ps-bubble { flex-basis: auto; width: 100%; }&#13;
+  .ps-bubble:before { left: 50%; top: -12px; bottom: auto; margin-left: -10px;&#13;
+    border-width: 0 10px 12px 10px; border-color: transparent transparent #7838CB transparent; }&#13;
+  .ps-bubble-actions .btn { display: block; width: 100%; margin: 0 0 8px; }&#13;
+}</css>
+        <data_table>sp_instance</data_table>
+        <demo_data/>
+        <description>Chappy greets the user and offers quick actions.</description>
+        <docs/>
+        <field_list/>
+        <has_preview>false</has_preview>
+        <id>ps-chappy-bubble</id>
+        <internal>false</internal>
+        <link><![CDATA[function link(scope, element, attrs, controller) {
+  
+}]]></link>
+        <name>Chappy Bubble</name>
+        <option_schema/>
+        <public>false</public>
+        <roles/>
+        <script><![CDATA[(function() {
+
+    // Runs on the server: get the logged-in user's first name for the greeting
+
+    data.firstName = gs.getUser().getFirstName() || 'there';
+})();]]></script>
+        <servicenow>false</servicenow>
+        <sys_class_name>sp_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-05 15:47:09</sys_created_on>
+        <sys_id>2e4040a48341d710b4397f29feaad359</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Chappy Bubble</sys_name>
+        <sys_package display_value="Permission Slip" source="x_2225490_permis_0">c541a20083891710b4397f29feaad3c7</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Permission Slip">c541a20083891710b4397f29feaad3c7</sys_scope>
+        <sys_update_name>sp_widget_2e4040a48341d710b4397f29feaad359</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-06 17:51:10</sys_updated_on>
+        <template><![CDATA[<div class="ps-chappy">
+  
+<img class="ps-chappy-img" src="x_2225490_permis_0.chappy.png" alt="Chappy, the Permission Slip helper">
+  
+<div class="ps-bubble">
+    
+<p class="ps-bubble-hi">Hi {{c.data.firstName}}! I'm Chappy. What can I help with?</p>
+    
+<div class="ps-bubble-actions">
+      
+<a class="btn btn-primary" href="?id=sc_cat_item&sys_id=7faf2bd483cd9710b4397f29feaad3f0">Start a request</a>
+      
+<a class="btn btn-default" href="?id=ps_my_slips">Check my request</a>
+      
+<button type="button" class="btn btn-default" ng-click="c.toggleTiers()" aria-expanded="{{c.showTiers}}">
+        
+{{c.showTiers ? 'Hide risk tiers' : 'Explain risk tiers'}}
+      
+</button>
+    
+</div>
+    
+<div class="ps-tiers" ng-if="c.showTiers">
+      
+<p><span class="ps-badge ps-low">Low</span> 0 to 2 points. Approved automatically.</p>
+      
+<p><span class="ps-badge ps-med">Medium</span> 3 to 5 points. Your manager reviews it.</p>
+      
+<p><span class="ps-badge ps-high">High</span> 6+ points, or any health data. The AI Review Board reviews it.</p>
+      
+<p class="ps-points">Points: customer data +3, internal data +1, external audience +2, decisions about people +3.</p>
+    
+</div>
+  
+</div>
+</div>]]></template>
+    </sp_widget>
+</record_update>

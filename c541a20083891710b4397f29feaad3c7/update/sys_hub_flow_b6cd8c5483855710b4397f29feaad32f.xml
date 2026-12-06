@@ -1,0 +1,745 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=416000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>When a Review Decision is approved, adds the tool to the AI Tool Registry.</description>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>add_approved_tool_to_registry</internal_name>
+        <label_cache>[{"name":"Created_1.current.request","label":"Trigger - Record Created➛Review Decision Record➛Request","reference":"x_2225490_permis_0_ai_tool_request","reference_display":"AI Tool Request","type":"reference","base_type":"reference","parent_table_name":"x_2225490_permis_0_review_decision","column_name":"request","usedInstances":{"2b52f1a4-cd6b-4f86-ab13-5b09cc158d76":["source_request"]}},{"name":"Created_1.current.decided_on","label":"Trigger - Record Created➛Review Decision Record➛Decided on","reference":"","reference_display":"Decided on","type":"glide_date_time","base_type":"glide_date_time","parent_table_name":"x_2225490_permis_0_review_decision","column_name":"decided_on","usedInstances":{"2b52f1a4-cd6b-4f86-ab13-5b09cc158d76":["approved_date"]}},{"name":"Created_1.current.risk_tier_at_decision","label":"Trigger - Record Created➛Review Decision Record➛Risk tier at decision","reference":"","reference_display":"Risk tier at decision","type":"choice","base_type":"choice","parent_table_name":"x_2225490_permis_0_review_decision","column_name":"risk_tier_at_decision","choices":[{"label":"-- None --","selected":false,"sequence":-1.0,"used":false,"image":"","reference":false,"rawLabel":"-- None --","missing":false,"value":""},{"parameters":{"name":"x_2225490_permis_0_review_decision","dependent_values":[""],"dependent_values_map":{"":"Low"}},"selected":false,"sequence":0.0,"used":false,"label":"Low","image":"","reference":false,"rawLabel":"Low","missing":false,"value":"low"},{"parameters":{"name":"x_2225490_permis_0_review_decision","dependent_values":[""],"dependent_values_map":{"":"Medium"}},"selected":false,"sequence":1.0,"used":false,"label":"Medium","image":"","reference":false,"rawLabel":"Medium","missing":false,"value":"medium"},{"parameters":{"name":"x_2225490_permis_0_review_decision","dependent_values":[""],"dependent_values_map":{"":"High"}},"selected":false,"sequence":2.0,"used":false,"label":"High","image":"","reference":false,"rawLabel":"High","missing":false,"value":"high"}],"usedInstances":{"2b52f1a4-cd6b-4f86-ab13-5b09cc158d76":["risk_tier"]}},{"name":"Created_1.current.request.opened_by","label":"Trigger - Record Created➛Review Decision Record➛Request➛Opened by","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"x_2225490_permis_0_ai_tool_request","column_name":"opened_by","usedInstances":{"2b52f1a4-cd6b-4f86-ab13-5b09cc158d76":["owner"]}},{"name":"Created_1.current.request.vendor","label":"Trigger - Record Created➛Review Decision Record➛Request➛Vendor","reference":"","reference_display":"Vendor","type":"string","base_type":"string","parent_table_name":"x_2225490_permis_0_ai_tool_request","column_name":"vendor","usedInstances":{"2b52f1a4-cd6b-4f86-ab13-5b09cc158d76":["vendor"]}},{"name":"Created_1.current.request.tool_name","label":"Trigger - Record Created➛Review Decision Record➛Request➛Tool name","reference":"","reference_display":"Tool name","type":"string","base_type":"string","parent_table_name":"x_2225490_permis_0_ai_tool_request","column_name":"tool_name","usedInstances":{"2b52f1a4-cd6b-4f86-ab13-5b09cc158d76":["name"]}}]</label_cache>
+        <master_snapshot>206f405883855710b4397f29feaad310</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Add approved tool to registry</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>a46f405883855710b4397f29feaad35d</remote_trigger_id>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-04 22:04:59</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>b6cd8c5483855710b4397f29feaad32f</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_name>Add approved tool to registry</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Permission Slip" source="x_2225490_permis_0">c541a20083891710b4397f29feaad3c7</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Permission Slip">c541a20083891710b4397f29feaad3c7</sys_scope>
+        <sys_update_name>sys_hub_flow_b6cd8c5483855710b4397f29feaad32f</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-04 22:11:56</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record>3c6f405883855710b4397f29feaad3a7</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=b6cd8c5483855710b4397f29feaad32f"/>
+    <sys_variable_value action="delete_multiple" query="document_key=b6cd8c5483855710b4397f29feaad32f"/>
+    <sys_flow_record_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <condition table="x_2225490_permis_0_review_decision">decision=approved^NQdecision=approved_with_conditions<item display_value="Approved" endquery="false" field="decision" goto="false" newquery="false" operator="=" or="false" value="approved"/>
+            <item display_value="Approved with conditions" endquery="false" field="decision" goto="false" newquery="true" operator="=" or="false" value="approved_with_conditions"/>
+        </condition>
+        <name/>
+        <on_delete>false</on_delete>
+        <on_insert>true</on_insert>
+        <on_update>false</on_update>
+        <published_version/>
+        <run_flow_in>background</run_flow_in>
+        <run_on_extended>false</run_on_extended>
+        <run_when_setting>both</run_when_setting>
+        <run_when_user_list/>
+        <run_when_user_setting>any</run_when_user_setting>
+        <sys_class_name>sys_flow_record_trigger</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-04 22:11:56</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>a46f405883855710b4397f29feaad35d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="Permission Slip">c541a20083891710b4397f29feaad3c7</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-04 22:11:56</sys_updated_on>
+        <table>x_2225490_permis_0_review_decision</table>
+        <trigger_definition/>
+    </sys_flow_record_trigger>
+    <sys_trigger_runner_mapping action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <data>{"run_flow_in":"background","run_when_user_list":[],"run_when_setting":"both","run_when_user_setting":"any","run_on_extended":"false"}</data>
+        <identifier>b6cd8c5483855710b4397f29feaad32f</identifier>
+        <identifier_type>flow</identifier_type>
+        <runner>FDTriggerRunner</runner>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-04 22:11:56</sys_created_on>
+        <sys_id>a06f405883855710b4397f29feaad35e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-04 22:11:56</sys_updated_on>
+        <trigger display_value="">a46f405883855710b4397f29feaad35d</trigger>
+    </sys_trigger_runner_mapping>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=b6cd8c5483855710b4397f29feaad32f^sys_idNOT INa06f405883855710b4397f29feaad35e"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=b6cd8c5483855710b4397f29feaad32f"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=b6cd8c5483855710b4397f29feaad32f^sys_idNOT IN7ecd8c5483855710b4397f29feaad330"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>b6cd8c5483855710b4397f29feaad32f</id>
+        <name>Add approved tool to registry</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-04 22:04:59</sys_created_on>
+        <sys_id>7ecd8c5483855710b4397f29feaad330</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-04 22:04:59</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=7ecd8c5483855710b4397f29feaad330"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=b6cd8c5483855710b4397f29feaad32f^sys_idNOT IN44ddcc5483855710b4397f29feaad32a,77cdcc5483855710b4397f29feaad312"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Add approved tool to registry">b6cd8c5483855710b4397f29feaad32f</model>
+        <model_id>b6cd8c5483855710b4397f29feaad32f</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_b6cd8c5483855710b4397f29feaad32f</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-04 22:05:03</sys_created_on>
+        <sys_id>44ddcc5483855710b4397f29feaad32a</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Permission Slip">c541a20083891710b4397f29feaad3c7</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-04 22:11:49</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=44ddcc5483855710b4397f29feaad32a"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Add approved tool to registry">b6cd8c5483855710b4397f29feaad32f</model>
+        <model_id>b6cd8c5483855710b4397f29feaad32f</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_b6cd8c5483855710b4397f29feaad32f</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-04 22:05:03</sys_created_on>
+        <sys_id>77cdcc5483855710b4397f29feaad312</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Permission Slip">c541a20083891710b4397f29feaad3c7</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-04 22:11:49</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=77cdcc5483855710b4397f29feaad312"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=b6cd8c5483855710b4397f29feaad32f"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=b6cd8c5483855710b4397f29feaad32f"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=b6cd8c5483855710b4397f29feaad32f^sys_idNOT INb7cd8c5483855710b4397f29feaad368"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Add approved tool to registry">b6cd8c5483855710b4397f29feaad32f</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-04 22:05:03</sys_created_on>
+        <sys_id>b7cd8c5483855710b4397f29feaad368</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-04 22:11:55</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9VYXW/iOBT9K1GediVGygeU0rfZ0tFWmm21wOw+dLuRE1+DtcFhEieUGfW/73U+IOSDQqEz9AUptrHPPT733Js8fNd94oKvX+kT4vqgd3QuJISC+JPVAnBYqmFHkLmamxNBiQzClX4lwxg6OguD+QTmC59IXMyIH+FgEFII9SuzoyfEj2G8im4p7oT/T7fJ99TzaXx+cizL6nUHhrOAcM4jx3BCSDgsHQoej3ggcDHlER6z+iv/zyhdoA03C7wZ92kIQr96eOzoCxLiYVIB+V6Z4gqNxzwysMDwbNO2LMOwLrume2G7pkVtAoaBG1aZqaCXDQRtQocnCYICXbNS4y4EQu+Fv1qvmCH1GU9z8hTxb7j7paHWMUDsHmRz60cnZyQb9mYB9+B+IRUZ6UiGM5sM/Hgu7jL8iktgJPZlwSWOxBHuBwsFWYHIEbHxLFiOigM/cZFGl0/6gUf89RORMuRuLCFShDPuI/VOxk0UxGGKfnRzfT8aOn9/nFz/fjNyRjfjyej2enIz1J/TuJyvsdoxQ5hjcbJwntcC+MTBVxco4rmLaDp65IV8IT96kieFBp87G11fB4JymUmkom2vmIq2tV1Ev0vchtEqb690YiHxQsj/xIZhU7JYhEEC9N+7P5snnCWXM2cL32HyvrgghAJpkbfLSvIuE9QQgWzgqkzCLqHnI/sovWsYP0nruZO9VurzgII/3Gyn4+R0iuLnYhFLxdaSCBk5MnAIpeU7VUsR00vaz2KrJ8DL0g9jgVs46xuqJ0BK5JrRzzzCAB4wfcfwNc6u4QN6GSvIS0/A5exzfsIoFlqAN4s/mheHyJ3UCn9kt3MyzSnHDX3wZEkl7EtUfvqDRxEX01IQbRhSzmoQ1qej+LQi4AxKdCSWx1N6Q/1Kkgq3lTp3cOabJmMuMMvoq7w3DdtlptE3eoRR2zA8q5T5dTCtKGVFMG/iAIflf5RK1d9DiVWKc/BGOVf2klGyrcGCBCWR3GauTwPNPBE0S0Gr2KV9kF+uZZkNDytd2I7QTtxSEJoQ/Afd1zbVgj38kfnBEq36eG90ifffNAxiQavupI7QuNA2K7Rfcjp/fTufZEEIu/Fsrzgnh9xcSiFrIlYn8Eabme4AumCgJdrohm5vMHA9YjHWv+iDZVa8cQOjEdu78MQXxJc0qbfNHxuFkzTp7QBnPAJgzSUPBni8P+bCbHTHbO59+OByBsJBqKHjK6er2eHU5xSKudNme+3oZJPfx2Y8uxx4PbPf9/r4DoQZz7rgErNr9cigf2Ff9ioZX4OyC6ZsYOaHvBlFqygF0uIGX7Kp8/oi8JayjUBKVY6OruECm950C5KdWSqc6pa01GOCULsLxIfbzTptDFH+EeqNivk+oNS1az8UlRvIWa25QCS/4fgWEtWytnB2dm9nFUUl27Ee/XYG3cvegNnNfsQGTX60AdMO8+x7kT3zJ2nNxKamZF/9J41p1NpFvELCFZmU24sd/c+pSDFPTor1dqTYR/dcRS62vpK+Buw7qndpE3LCoqcggBOwspcPAw0nNDxT40zLv2kC1dyVJmeADPvYa+P5mgJzrInvqDF1ZGt9/1RcWW9fK304rOWt2flVtYpuTvtuDbRPej27pdMeVN+tmwC9gPfsa9zBOZM0peDOQnfYvtU9G0tdSbLbitiziJ006uZKdlzUjbXspaiPr1K7vgw0oDjT+vP4P7LkwZQjIAAA</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=b6cd8c5483855710b4397f29feaad32f^sys_idNOT INb01e0c9483855710b4397f29feaad347"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Create Record">2de05916c31332002841b63b12d3aee1</action_type>
+        <action_type_parent display_value="Create Record">02f0b88cc3c632002841b63b12d3aeff</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>2de05916c31332002841b63b12d3aee1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Add approved tool to registry">b6cd8c5483855710b4397f29feaad32f</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-04 22:06:12</sys_created_on>
+        <sys_id>b01e0c9483855710b4397f29feaad347</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Permission Slip">c541a20083891710b4397f29feaad3c7</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-12-04 22:16:02</sys_updated_on>
+        <ui_id>2b52f1a4-cd6b-4f86-ab13-5b09cc158d76</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VTU/jMBD9K5XPUZS0UEFvCIS00i5IgLiwrDWJp621ThzsSaFb9b/vOE5LxfdKXJA2N8+8Z7839kxuVkIrMRHjHLP9w3xcjvLRaJhlw4O9vBiPinyoRoC4JxJRQ4WMJCgMym6RiAWYNgQf5HA43N87zGSDrtJeZhK0JGuNdDjTntyS0Ur7xsDyuicdfRtcMWJw8Ygo59ooh7WY3NwmogHHxxA6MVk9SX1UtIECDUOvgupXTNCyeTH2fZc7OIsJ61TQkyUCHwhrhSxkCsZjIiqoFZBlIxNyLQccgjqvzXKLmOuaeEMRsA9e/+FjD7KAmyI7KzHmtkvZFyyGpydAcMk7l9S6HlrOrS7Rx5oonEJr6Hg3FgHnDWlbR0pns2db01b1WSyJ2G6wuR+OtJ5FYBN8BuW9jenl3N5fbFSe6rorSZ80tgSzXQGR00VLQc9KoMGKN5IVNI2uZ7JxdqE7Mmup0pnhRTo19p4P9XpWp1AG4SmXFdJTjp904WtwOrj4wdsweZ0Iv/THBrx/9MJFlHdtUBKd9R5kLEOglE43dMQHLLCXu0423aAwO3z1YeXF40PqGsDvdEKI/2yzbKRWq2N+AIRK5mnZOq4VpQ7vGE5p1xkBul7/WrAy697nRBwT7H2NH8BbtsyJYskUp/1vSfpN2gYigbj8pfZceaZyjfmWGMqX8IazwOBmkB3H29bx8+2VvCs1MAio9REJ8U6ezYv/pf280v7joH2/HzaD9lSjUf6FBtlMWaz4TgllbJgnk7ZPDq77ZD9t88+atvk4674vNHOjuS8/cnf+rq8M39u/mV1eqIwIAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=b01e0c9483855710b4397f29feaad347"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=b6cd8c5483855710b4397f29feaad32f"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=b6cd8c5483855710b4397f29feaad32f"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=b6cd8c5483855710b4397f29feaad32f"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=b6cd8c5483855710b4397f29feaad32f"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_variable_b6cd8c5483855710b4397f29feaad32f"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_b6cd8c5483855710b4397f29feaad32f</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-04 22:05:03</sys_created_on>
+        <sys_id>0cddcc5483855710b4397f29feaad325</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Permission Slip" source="x_2225490_permis_0">c541a20083891710b4397f29feaad3c7</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Permission Slip">c541a20083891710b4397f29feaad3c7</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-04 22:05:03</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_b6cd8c5483855710b4397f29feaad32f</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-04 22:05:03</sys_created_on>
+        <sys_id>c4ddcc5483855710b4397f29feaad331</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Permission Slip" source="x_2225490_permis_0">c541a20083891710b4397f29feaad3c7</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Permission Slip">c541a20083891710b4397f29feaad3c7</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-04 22:05:03</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_b6cd8c5483855710b4397f29feaad32f"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_b6cd8c5483855710b4397f29feaad32f"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>When a Review Decision is approved, adds the tool to the AI Tool Registry.</description>
+        <flow_priority>MEDIUM</flow_priority>
+        <internal_name>add_approved_tool_to_registry</internal_name>
+        <label_cache>[{"name":"Created_1.current.request","label":"Trigger - Record Created➛Review Decision Record➛Request","reference":"x_2225490_permis_0_ai_tool_request","reference_display":"AI Tool Request","type":"reference","base_type":"reference","parent_table_name":"x_2225490_permis_0_review_decision","column_name":"request","usedInstances":{"2b52f1a4-cd6b-4f86-ab13-5b09cc158d76":["source_request"]}},{"name":"Created_1.current.decided_on","label":"Trigger - Record Created➛Review Decision Record➛Decided on","reference":"","reference_display":"Decided on","type":"glide_date_time","base_type":"glide_date_time","parent_table_name":"x_2225490_permis_0_review_decision","column_name":"decided_on","usedInstances":{"2b52f1a4-cd6b-4f86-ab13-5b09cc158d76":["approved_date"]}},{"name":"Created_1.current.risk_tier_at_decision","label":"Trigger - Record Created➛Review Decision Record➛Risk tier at decision","reference":"","reference_display":"Risk tier at decision","type":"choice","base_type":"choice","parent_table_name":"x_2225490_permis_0_review_decision","column_name":"risk_tier_at_decision","choices":[{"label":"-- None --","selected":false,"sequence":-1.0,"used":false,"image":"","reference":false,"rawLabel":"-- None --","missing":false,"value":""},{"parameters":{"name":"x_2225490_permis_0_review_decision","dependent_values":[""],"dependent_values_map":{"":"Low"}},"selected":false,"sequence":0.0,"used":false,"label":"Low","image":"","reference":false,"rawLabel":"Low","missing":false,"value":"low"},{"parameters":{"name":"x_2225490_permis_0_review_decision","dependent_values":[""],"dependent_values_map":{"":"Medium"}},"selected":false,"sequence":1.0,"used":false,"label":"Medium","image":"","reference":false,"rawLabel":"Medium","missing":false,"value":"medium"},{"parameters":{"name":"x_2225490_permis_0_review_decision","dependent_values":[""],"dependent_values_map":{"":"High"}},"selected":false,"sequence":2.0,"used":false,"label":"High","image":"","reference":false,"rawLabel":"High","missing":false,"value":"high"}],"usedInstances":{"2b52f1a4-cd6b-4f86-ab13-5b09cc158d76":["risk_tier"]}},{"name":"Created_1.current.request.opened_by","label":"Trigger - Record Created➛Review Decision Record➛Request➛Opened by","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"x_2225490_permis_0_ai_tool_request","column_name":"opened_by","usedInstances":{"2b52f1a4-cd6b-4f86-ab13-5b09cc158d76":["owner"]}},{"name":"Created_1.current.request.vendor","label":"Trigger - Record Created➛Review Decision Record➛Request➛Vendor","reference":"","reference_display":"Vendor","type":"string","base_type":"string","parent_table_name":"x_2225490_permis_0_ai_tool_request","column_name":"vendor","usedInstances":{"2b52f1a4-cd6b-4f86-ab13-5b09cc158d76":["vendor"]}},{"name":"Created_1.current.request.tool_name","label":"Trigger - Record Created➛Review Decision Record➛Request➛Tool name","reference":"","reference_display":"Tool name","type":"string","base_type":"string","parent_table_name":"x_2225490_permis_0_ai_tool_request","column_name":"tool_name","usedInstances":{"2b52f1a4-cd6b-4f86-ab13-5b09cc158d76":["name"]}}]</label_cache>
+        <master>true</master>
+        <name>Add approved tool to registry</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Add approved tool to registry">b6cd8c5483855710b4397f29feaad32f</parent_flow>
+        <remote_trigger_id/>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-04 22:11:55</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>206f405883855710b4397f29feaad310</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Permission Slip">c541a20083891710b4397f29feaad3c7</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-04 22:11:55</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=206f405883855710b4397f29feaad310"/>
+    <sys_variable_value action="delete_multiple" query="document_key=206f405883855710b4397f29feaad310"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=206f405883855710b4397f29feaad310"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=206f405883855710b4397f29feaad310^sys_idNOT IN606f405883855710b4397f29feaad311"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>206f405883855710b4397f29feaad310</id>
+        <name>Add approved tool to registry</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-04 22:11:55</sys_created_on>
+        <sys_id>606f405883855710b4397f29feaad311</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-04 22:11:55</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=606f405883855710b4397f29feaad311"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=206f405883855710b4397f29feaad310^sys_idNOT INa86f405883855710b4397f29feaad323,e46f405883855710b4397f29feaad312"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Add approved tool to registry">206f405883855710b4397f29feaad310</model>
+        <model_id>206f405883855710b4397f29feaad310</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_206f405883855710b4397f29feaad310</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-04 22:11:55</sys_created_on>
+        <sys_id>a86f405883855710b4397f29feaad323</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Permission Slip">c541a20083891710b4397f29feaad3c7</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-04 22:11:55</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=a86f405883855710b4397f29feaad323"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Add approved tool to registry">206f405883855710b4397f29feaad310</model>
+        <model_id>206f405883855710b4397f29feaad310</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_206f405883855710b4397f29feaad310</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-04 22:11:55</sys_created_on>
+        <sys_id>e46f405883855710b4397f29feaad312</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Permission Slip">c541a20083891710b4397f29feaad3c7</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-04 22:11:55</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=e46f405883855710b4397f29feaad312"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=206f405883855710b4397f29feaad310"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=206f405883855710b4397f29feaad310"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=206f405883855710b4397f29feaad310^sys_idNOT INe06f405883855710b4397f29feaad339"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Add approved tool to registry">206f405883855710b4397f29feaad310</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-04 22:11:56</sys_created_on>
+        <sys_id>e06f405883855710b4397f29feaad339</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-04 22:11:56</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9VYXW/iOBT9K1GediVGygeU0rfZ0tFWmm21wOw+dLuRE1+DtcFhEieUGfW/73U+IOSDQqEz9AUptrHPPT733Js8fNd94oKvX+kT4vqgd3QuJISC+JPVAnBYqmFHkLmamxNBiQzClX4lwxg6OguD+QTmC59IXMyIH+FgEFII9SuzoyfEj2G8im4p7oT/T7fJ99TzaXx+cizL6nUHhrOAcM4jx3BCSDgsHQoej3ggcDHlER6z+iv/zyhdoA03C7wZ92kIQr96eOzoCxLiYVIB+V6Z4gqNxzwysMDwbNO2LMOwLrume2G7pkVtAoaBG1aZqaCXDQRtQocnCYICXbNS4y4EQu+Fv1qvmCH1GU9z8hTxb7j7paHWMUDsHmRz60cnZyQb9mYB9+B+IRUZ6UiGM5sM/Hgu7jL8iktgJPZlwSWOxBHuBwsFWYHIEbHxLFiOigM/cZFGl0/6gUf89RORMuRuLCFShDPuI/VOxk0UxGGKfnRzfT8aOn9/nFz/fjNyRjfjyej2enIz1J/TuJyvsdoxQ5hjcbJwntcC+MTBVxco4rmLaDp65IV8IT96kieFBp87G11fB4JymUmkom2vmIq2tV1Ev0vchtEqb690YiHxQsj/xIZhU7JYhEEC9N+7P5snnCWXM2cL32HyvrgghAJpkbfLSvIuE9QQgWzgqkzCLqHnI/sovWsYP0nruZO9VurzgII/3Gyn4+R0iuLnYhFLxdaSCBk5MnAIpeU7VUsR00vaz2KrJ8DL0g9jgVs46xuqJ0BK5JrRzzzCAB4wfcfwNc6u4QN6GSvIS0/A5exzfsIoFlqAN4s/mheHyJ3UCn9kt3MyzSnHDX3wZEkl7EtUfvqDRxEX01IQbRhSzmoQ1qej+LQi4AxKdCSWx1N6Q/1Kkgq3lTp3cOabJmMuMMvoq7w3DdtlptE3eoRR2zA8q5T5dTCtKGVFMG/iAIflf5RK1d9DiVWKc/BGOVf2klGyrcGCBCWR3GauTwPNPBE0S0Gr2KV9kF+uZZkNDytd2I7QTtxSEJoQ/Afd1zbVgj38kfnBEq36eG90ifffNAxiQavupI7QuNA2K7Rfcjp/fTufZEEIu/Fsrzgnh9xcSiFrIlYn8Eabme4AumCgJdrohm5vMHA9YjHWv+iDZVa8cQOjEdu78MQXxJc0qbfNHxuFkzTp7QBnPAJgzSUPBni8P+bCbHTHbO59+OByBsJBqKHjK6er2eHU5xSKudNme+3oZJPfx2Y8uxx4PbPf9/r4DoQZz7rgErNr9cigf2Ff9ioZX4OyC6ZsYOaHvBlFqygF0uIGX7Kp8/oi8JayjUBKVY6OruECm950C5KdWSqc6pa01GOCULsLxIfbzTptDFH+EeqNivk+oNS1az8UlRvIWa25QCS/4fgWEtWytnB2dm9nFUUl27Ee/XYG3cvegNnNfsQGTX60AdMO8+x7kT3zJ2nNxKamZF/9J41p1NpFvELCFZmU24sd/c+pSDFPTor1dqTYR/dcRS62vpK+Buw7qndpE3LCoqcggBOwspcPAw0nNDxT40zLv2kC1dyVJmeADPvYa+P5mgJzrInvqDF1ZGt9/1RcWW9fK304rOWt2flVtYpuTvtuDbRPej27pdMeVN+tmwC9gPfsa9zBOZM0peDOQnfYvtU9G0tdSbLbitiziJ006uZKdlzUjbXspaiPr1K7vgw0oDjT+vP4P7LkwZQjIAAA</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=206f405883855710b4397f29feaad310^sys_idNOT IN206f405883855710b4397f29feaad337"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Create Record">2de05916c31332002841b63b12d3aee1</action_type>
+        <action_type_parent display_value="Create Record">02f0b88cc3c632002841b63b12d3aeff</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>2de05916c31332002841b63b12d3aee1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Add approved tool to registry">206f405883855710b4397f29feaad310</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-04 22:11:56</sys_created_on>
+        <sys_id>206f405883855710b4397f29feaad337</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Permission Slip">c541a20083891710b4397f29feaad3c7</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-04 22:11:56</sys_updated_on>
+        <ui_id>2b52f1a4-cd6b-4f86-ab13-5b09cc158d76</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VTU/jMBD9K5XPUZS0UEFvCIS00i5IgLiwrDWJp621ThzsSaFb9b/vOE5LxfdKXJA2N8+8Z7839kxuVkIrMRHjHLP9w3xcjvLRaJhlw4O9vBiPinyoRoC4JxJRQ4WMJCgMym6RiAWYNgQf5HA43N87zGSDrtJeZhK0JGuNdDjTntyS0Ur7xsDyuicdfRtcMWJw8Ygo59ooh7WY3NwmogHHxxA6MVk9SX1UtIECDUOvgupXTNCyeTH2fZc7OIsJ61TQkyUCHwhrhSxkCsZjIiqoFZBlIxNyLQccgjqvzXKLmOuaeEMRsA9e/+FjD7KAmyI7KzHmtkvZFyyGpydAcMk7l9S6HlrOrS7Rx5oonEJr6Hg3FgHnDWlbR0pns2db01b1WSyJ2G6wuR+OtJ5FYBN8BuW9jenl3N5fbFSe6rorSZ80tgSzXQGR00VLQc9KoMGKN5IVNI2uZ7JxdqE7Mmup0pnhRTo19p4P9XpWp1AG4SmXFdJTjp904WtwOrj4wdsweZ0Iv/THBrx/9MJFlHdtUBKd9R5kLEOglE43dMQHLLCXu0423aAwO3z1YeXF40PqGsDvdEKI/2yzbKRWq2N+AIRK5mnZOq4VpQ7vGE5p1xkBul7/WrAy697nRBwT7H2NH8BbtsyJYskUp/1vSfpN2gYigbj8pfZceaZyjfmWGMqX8IazwOBmkB3H29bx8+2VvCs1MAio9REJ8U6ezYv/pf280v7joH2/HzaD9lSjUf6FBtlMWaz4TgllbJgnk7ZPDq77ZD9t88+atvk4674vNHOjuS8/cnf+rq8M39u/mV1eqIwIAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=206f405883855710b4397f29feaad337"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=206f405883855710b4397f29feaad310"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=206f405883855710b4397f29feaad310"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=206f405883855710b4397f29feaad310"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=206f405883855710b4397f29feaad310"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_variable_206f405883855710b4397f29feaad310"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_206f405883855710b4397f29feaad310</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-04 22:11:55</sys_created_on>
+        <sys_id>206f405883855710b4397f29feaad31f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Permission Slip" source="x_2225490_permis_0">c541a20083891710b4397f29feaad3c7</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Permission Slip">c541a20083891710b4397f29feaad3c7</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-04 22:11:55</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_206f405883855710b4397f29feaad310</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-04 22:11:55</sys_created_on>
+        <sys_id>ac6f405883855710b4397f29feaad32a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Permission Slip" source="x_2225490_permis_0">c541a20083891710b4397f29feaad3c7</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Permission Slip">c541a20083891710b4397f29feaad3c7</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-04 22:11:55</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_206f405883855710b4397f29feaad310"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_206f405883855710b4397f29feaad310"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>b6cd8c5483855710b4397f29feaad32f</sys_id>
+        <latest_snapshot>206f405883855710b4397f29feaad310</latest_snapshot>
+        <compiler_build>glide-australia-02-11-2026__patch7-09-17-2026_10-06-2026_0905.zip</compiler_build>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=b6cd8c5483855710b4397f29feaad32f^sys_idNOT INa86f405883855710b4397f29feaad35e"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.OncePerRecord</binding_strategy>
+        <plan>{"@class":"com.snc.process_flow.engine.serialization.plan_data.ChunkingPlanData","chunk_data":{"table":"sys_flow_trigger_plan","id":"a86f405883855710b4397f29feaad35e","name":"plan","plan_signature":null},"plan_data":"CHUNKING_PLAN"}</plan>
+        <plan_id>b6cd8c5483855710b4397f29feaad32f</plan_id>
+        <snapshot>f85050d883855710b4397f29feaad3b7</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-04 22:11:56</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>a86f405883855710b4397f29feaad35e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-04 22:11:56</sys_updated_on>
+        <trigger display_value="">a46f405883855710b4397f29feaad35d</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=b6cd8c5483855710b4397f29feaad32f"/>
+</record_update>

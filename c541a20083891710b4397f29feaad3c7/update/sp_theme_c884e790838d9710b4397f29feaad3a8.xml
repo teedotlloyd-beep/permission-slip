@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_theme">
+    <sp_theme action="INSERT_OR_UPDATE">
+        <css_variables>$brand-primary: #7838CB;&#13;
+$navbar-inverse-bg: #35164F;&#13;
+$navbar-inverse-link-color: #FFFFFF;&#13;
+$link-color: #7838CB;&#13;
+$body-bg: #F7F8FC;&#13;
+$text-color: #1A2233;&#13;
+$text-muted: #5B6475;&#13;
+$input-border: #8A7C9C;&#13;
+$brand-success: #15803D;&#13;
+$brand-warning: #B45309;&#13;
+$brand-danger: #B91C1C;</css_variables>
+        <footer display_value="Permission Slip Footer">ee0a0ce48381d710b4397f29feaad3d4</footer>
+        <footer_fixed>false</footer_fixed>
+        <header display_value="Stock Header">bf5ec2f2cb10120000f8d856634c9c0c</header>
+        <icon>4db46f90838d9710b4397f29feaad351</icon>
+        <logo>5394ab90838d9710b4397f29feaad30d</logo>
+        <logo_alt_text>Permission Slip</logo_alt_text>
+        <matching_now_experience_theme/>
+        <name>Permission Slip</name>
+        <navbar_fixed>true</navbar_fixed>
+        <sys_class_name>sp_theme</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-05 13:43:24</sys_created_on>
+        <sys_id>c884e790838d9710b4397f29feaad3a8</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_name>Permission Slip</sys_name>
+        <sys_package display_value="Permission Slip" source="x_2225490_permis_0">c541a20083891710b4397f29feaad3c7</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Permission Slip">c541a20083891710b4397f29feaad3c7</sys_scope>
+        <sys_update_name>sp_theme_c884e790838d9710b4397f29feaad3a8</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-05 16:30:55</sys_updated_on>
+        <turn_off_scss_compilation>false</turn_off_scss_compilation>
+    </sp_theme>
+    <sys_translated_text action="delete_multiple" query="documentkey=c884e790838d9710b4397f29feaad3a8"/>
+</record_update>

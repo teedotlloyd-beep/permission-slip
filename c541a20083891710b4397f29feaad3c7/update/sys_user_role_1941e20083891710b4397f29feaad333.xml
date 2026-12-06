@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
+    <sys_user_role action="INSERT_OR_UPDATE">
+        <assignable_by/>
+        <can_delegate>true</can_delegate>
+        <description>Approves or rejects requests</description>
+        <elevated_privilege>false</elevated_privilege>
+        <federated_id>9oGqyo7afVkid2a100bfgrVCtC8Cxn3R6Fme7dCgh/A=</federated_id>
+        <grantable>true</grantable>
+        <includes_roles/>
+        <name>x_2225490_permis_0.reviewer</name>
+        <scoped_admin>false</scoped_admin>
+        <suffix>reviewer</suffix>
+        <sys_class_name>sys_user_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-04 14:10:49</sys_created_on>
+        <sys_id>1941e20083891710b4397f29feaad333</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_2225490_permis_0.reviewer</sys_name>
+        <sys_package display_value="Permission Slip" source="x_2225490_permis_0">c541a20083891710b4397f29feaad3c7</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Permission Slip">c541a20083891710b4397f29feaad3c7</sys_scope>
+        <sys_update_name>sys_user_role_1941e20083891710b4397f29feaad333</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-04 14:10:49</sys_updated_on>
+    </sys_user_role>
+</record_update>

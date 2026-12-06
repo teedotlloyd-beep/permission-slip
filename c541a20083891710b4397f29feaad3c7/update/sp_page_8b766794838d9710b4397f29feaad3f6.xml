@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_page">
+    <sp_page action="INSERT_OR_UPDATE">
+        <category>custom</category>
+        <css>/* Hero: desktop */&#13;
+.ps-hero { border-radius:16px; padding:32px 40px; margin-top:24px; display:flex; align-items:center;&#13;
+  justify-content:space-between; flex-wrap:nowrap; gap:16px; overflow:hidden; }&#13;
+.ps-hero-text { max-width:600px; flex:1 1 auto; }&#13;
+.ps-hero-title { color:#35164F; font-weight:800; font-size:38px; margin-top:0; }&#13;
+.ps-hero-mark { border-bottom:4px solid #7838CB; }&#13;
+.ps-hero-sub { font-size:19px; color:#1A2233; }&#13;
+.ps-hero-btn { display:inline-block; background:linear-gradient(180deg,#8A4BDB,#6A2BBE); color:#FFFFFF;&#13;
+  padding:14px 28px; border-radius:10px; font-weight:600; font-size:17px; text-decoration:none;&#13;
+  box-shadow:0 6px 16px rgba(120,56,203,.35); }&#13;
+.ps-hero-btn:hover, .ps-hero-btn:focus { color:#FFFFFF; text-decoration:none; }&#13;
+.ps-hero-art { height:300px; flex-shrink:0; margin:-32px -40px -32px 0; }&#13;
+&#13;
+/* Tablet */&#13;
+@media (max-width: 991px) {&#13;
+  .ps-hero-title { font-size:32px; }&#13;
+  .ps-hero-art { height:240px; margin:-32px -40px -32px 0; }&#13;
+}&#13;
+&#13;
+/* Phone */&#13;
+@media (max-width: 767px) {&#13;
+  .ps-hero { flex-wrap:wrap; padding:24px 20px 0; margin-top:12px; }&#13;
+  .ps-hero-text { flex-basis:100%; }&#13;
+  .ps-hero-title { font-size:28px; }&#13;
+  .ps-hero-sub { font-size:17px; }&#13;
+  .ps-hero-btn { display:block; text-align:center; }&#13;
+  .ps-hero-art { height:auto; width:70%; max-width:260px; margin:16px auto 0; display:block; }&#13;
+}&#13;
+&#13;
+/* Tiles: 2 per row on tablets */&#13;
+@media (min-width: 480px) and (max-width: 991px) {&#13;
+  .col-md-3 { float: left; width: 50%; }&#13;
+}</css>
+        <draft>false</draft>
+        <dynamic_title_structure/>
+        <human_readable_url_structure/>
+        <id>ps_index</id>
+        <internal>false</internal>
+        <omit_watcher>false</omit_watcher>
+        <public>false</public>
+        <roles/>
+        <seo_script/>
+        <short_description>Home page for the Permission Slip portal</short_description>
+        <sys_class_name>sp_page</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-05 13:52:22</sys_created_on>
+        <sys_id>8b766794838d9710b4397f29feaad3f6</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name>ps_index</sys_name>
+        <sys_package display_value="Permission Slip" source="x_2225490_permis_0">c541a20083891710b4397f29feaad3c7</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Permission Slip">c541a20083891710b4397f29feaad3c7</sys_scope>
+        <sys_update_name>sp_page_8b766794838d9710b4397f29feaad3f6</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-06 18:05:19</sys_updated_on>
+        <title>Permission Slip Home</title>
+        <use_seo_script>false</use_seo_script>
+    </sp_page>
+    <sys_translated_text action="delete_multiple" query="documentkey=8b766794838d9710b4397f29feaad3f6"/>
+</record_update>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="01ecea4483c91710b4397f29feaad31c" label="Review Decision" max_length="40" name="x_2225490_permis_0_review_decision" text_index="true" type="collection">
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" display="true" label="Number" max_length="40" name="number" type="string"/>
+        <element label="Reviewer" max_length="32" name="reviewer" reference="sys_user" type="reference"/>
+        <element choice="1" label="Decision" max_length="40" name="decision" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Approved with conditions" sequence="1" value="approved_with_conditions"/>
+                <element inactive_on_update="false" label="Approved" sequence="0" value="approved"/>
+                <element inactive_on_update="false" label="Rejected" sequence="2" value="rejected"/>
+            </choice>
+        </element>
+        <element label="Request" max_length="32" name="request" reference="x_2225490_permis_0_ai_tool_request" type="reference"/>
+        <element label="Decided on" max_length="40" name="decided_on" type="glide_date_time"/>
+        <element label="Reason" max_length="1000" name="reason" type="string"/>
+        <element label="Conditions" max_length="1000" name="conditions" type="string"/>
+        <element choice="3" default="person" label="Decided by" max_length="255" name="decided_by" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Person" sequence="0" value="person"/>
+                <element inactive_on_update="false" label="System" sequence="1" value="system"/>
+            </choice>
+        </element>
+        <element choice="1" label="Risk tier at decision" max_length="40" name="risk_tier_at_decision" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="High" sequence="2" value="high"/>
+                <element inactive_on_update="false" label="Medium" sequence="1" value="medium"/>
+                <element inactive_on_update="false" label="Low" sequence="0" value="low"/>
+            </choice>
+        </element>
+        <index name="index">
+            <element name="request"/>
+        </index>
+        <index name="index2">
+            <element name="reviewer"/>
+        </index>
+    </element>
+</database>

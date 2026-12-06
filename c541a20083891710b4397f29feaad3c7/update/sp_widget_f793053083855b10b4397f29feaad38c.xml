@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_widget">
+    <sp_widget action="INSERT_OR_UPDATE">
+        <category>custom</category>
+        <client_script><![CDATA[api.controller = function(spUtil) {
+
+    var c = this;
+
+    c.decide = function(a, state) {
+
+        a.error = '';
+
+        if (state == 'rejected' && !(a.note || '').trim()) {
+
+            a.error = 'Please add a note before rejecting.';
+
+            return;
+
+        }
+
+        c.server.get({
+
+            action: 'decide',
+
+            sys_id: a.sys_id,
+
+            state: state,
+
+            note: a.note
+
+        }).then(function(r) {
+
+            if (r.data.error) {
+
+                a.error = r.data.error;
+
+                return;
+
+            }
+
+            c.data.items = r.data.items;
+
+            spUtil.addInfoMessage(state == 'approved' ?
+
+                'Approved. The requester will get an email.' :
+
+                'Rejected. Your note was saved with the decision.');
+
+        });
+
+    };
+};]]></client_script>
+        <controller_as>c</controller_as>
+        <css/>
+        <data_table>sp_instance</data_table>
+        <demo_data/>
+        <description/>
+        <docs/>
+        <field_list/>
+        <has_preview>false</has_preview>
+        <id>ps-approvals</id>
+        <internal>false</internal>
+        <link><![CDATA[function link(scope, element, attrs, controller) {
+  
+}]]></link>
+        <name>Permission Slip Approvals</name>
+        <option_schema/>
+        <public>false</public>
+        <roles/>
+        <script><![CDATA[(function() {
+
+    var REQ_TABLE = 'x_2225490_permis_0_ai_tool_request';
+
+    // 1. Handle an Approve / Reject click
+
+    if (input && input.action == 'decide') {
+
+        var ap = new GlideRecord('sysapproval_approver');
+
+        if (ap.get(input.sys_id) &&
+
+            ap.getValue('approver') == gs.getUserID() &&
+
+            ap.getValue('state') == 'requested') {
+
+            var note = (input.note || '').trim();
+
+            if (input.state == 'rejected' && !note) {
+
+                data.error = 'Please add a note before rejecting.';
+
+            } else {
+
+                if (note)
+
+                    ap.comments = note;
+
+                ap.setValue('state', input.state == 'rejected' ? 'rejected' : 'approved');
+
+                ap.update();
+
+            }
+
+        }
+
+    }
+
+    // 2. List my pending approvals for Permission Slip requests
+
+    data.items = [];
+
+    var gr = new GlideRecord('sysapproval_approver');
+
+    gr.addQuery('approver', gs.getUserID());
+
+    gr.addQuery('state', 'requested');
+
+    gr.addQuery('sysapproval.sys_class_name', REQ_TABLE);
+
+    gr.orderBy('sys_created_on');
+
+    gr.query();
+
+    while (gr.next()) {
+
+        var req = gr.sysapproval.getRefRecord();
+
+        data.items.push({
+
+            sys_id: gr.getUniqueValue(),
+
+            number: req.getDisplayValue('number'),
+
+            short_description: req.getDisplayValue('short_description'),
+
+            tier: req.getDisplayValue('risk_tier'),
+
+            opened_by: req.getDisplayValue('opened_by'),
+
+            purpose: req.getDisplayValue('purpose'),
+
+            note: ''
+
+        });
+
+    }
+})();]]></script>
+        <servicenow>false</servicenow>
+        <sys_class_name>sp_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-06 15:19:31</sys_created_on>
+        <sys_id>f793053083855b10b4397f29feaad38c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Permission Slip Approvals</sys_name>
+        <sys_package display_value="Permission Slip" source="x_2225490_permis_0">c541a20083891710b4397f29feaad3c7</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Permission Slip">c541a20083891710b4397f29feaad3c7</sys_scope>
+        <sys_update_name>sp_widget_f793053083855b10b4397f29feaad38c</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-06 15:19:31</sys_updated_on>
+        <template><![CDATA[<div class="ps-approvals">
+  
+<h2 class="h4">Waiting for your decision</h2>
+  
+<p class="text-muted" ng-if="!c.data.items.length">Nothing is waiting for you right now.</p>
+  
+<div class="panel panel-default" ng-repeat="a in c.data.items">
+    
+<div class="panel-body">
+      
+<h3 class="h5"><strong>{{a.number}}</strong> &middot; {{a.short_description}}</h3>
+      
+<p class="text-muted">{{a.tier}} risk &middot; requested by {{a.opened_by}}</p>
+      
+<p ng-if="a.purpose">{{a.purpose}}</p>
+      
+<label for="note-{{a.sys_id}}">Notes for the requester</label>
+      
+<textarea id="note-{{a.sys_id}}" class="form-control" rows="2"
+                
+ng-model="a.note" placeholder="Required if you reject"></textarea>
+      
+<p class="text-danger" role="alert" ng-if="a.error">{{a.error}}</p>
+      
+<div style="margin-top:10px">
+        
+<button class="btn btn-primary" ng-click="c.decide(a, 'approved')">Approve</button>
+        
+<button class="btn btn-danger" ng-click="c.decide(a, 'rejected')">Reject</button>
+      
+</div>
+    
+</div>
+  
+</div>
+</div>]]></template>
+    </sp_widget>
+</record_update>

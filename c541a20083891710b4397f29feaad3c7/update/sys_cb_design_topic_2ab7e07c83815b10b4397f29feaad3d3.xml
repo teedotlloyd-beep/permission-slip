@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_cb_design_topic">
+    <sys_cb_design_topic action="INSERT_OR_UPDATE">
+        <compiled_topic display_value="chappy_oops">9ab7e07c83815b10b4397f29feaad3bd</compiled_topic>
+        <design_definition>{"type":"FlowTopic","triggers":[{"type":"Trigger","name":"b85bae49bbff40e2a626a4d1e7e88c62","triggerType":"request","applicability":{"type":"Applicability","mode":"script","value":"true"},"id":"b85bae49bbff40e2a626a4d1e7e88c62"}],"goals":[{"name":"primary","trigger_id":"b85bae49bbff40e2a626a4d1e7e88c62","nodes":[{"type":"StartGoal","goal_id":"primary","greeting_msg":{"type":"String","mode":"string","value":""},"id":"026d0caebb7c42c6bd2682897790e194","name":"Start","expert_mode":false},{"type":"TerminateGoal","goal_id":"primary","confirmation_msg":{"type":"String","mode":"string","value":""},"id":"9faa4ce8507446939f5de6ef44f46568","name":"End","expert_mode":false},{"type":"TextOutputPrompt","value":[{"type":"String","mode":"string","value":"gs.getMessageLang(\"Sorry about that! Tell us what happened, and the tool goes back under review right away.\", vaContext.getRequesterLang())"}],"request_feedback":true,"isCollapsible":true,"id":"873020edc62b47149309c5d79740662d","name":"Sorry","goal_id":"primary","applicability":{"type":"Applicability","mode":"script","value":"true"},"expert_mode":false,"secure":false},{"type":"LinkOutputPrompt","header":{"type":"String","mode":"string","value":"gs.getMessageLang(\"Report it here:\", vaContext.getRequesterLang())"},"label":{"type":"String","mode":"string","value":"gs.getMessageLang(\"Report an AI Issue\", vaContext.getRequesterLang())"},"url":{"type":"String","mode":"string","value":"/ps?id=sc_cat_item&amp;sys_id=8737d92883c9d710b4397f29feaad346"},"link_type":"single","multi_link_script":"","id":"020418a483a74fcfadafcb102f34e365","name":"Report Link","goal_id":"primary","applicability":{"type":"Applicability","mode":"script","value":"true"},"expert_mode":false}],"edges":[{"type":"Edge","source_node_id":"026d0caebb7c42c6bd2682897790e194","target_node_id":"873020edc62b47149309c5d79740662d","id":"d0c6f35246b94304adef9efd86504009"},{"type":"Edge","source_node_id":"873020edc62b47149309c5d79740662d","target_node_id":"020418a483a74fcfadafcb102f34e365","id":"9bd2ffacb3cf4008aa793c91c06e78f5"},{"type":"Edge","source_node_id":"020418a483a74fcfadafcb102f34e365","target_node_id":"9faa4ce8507446939f5de6ef44f46568","id":"b6f466eaddbd4c91b1bb2bdd08a04f06"}],"id":"primary"}],"script_variables":[],"glide_variables":[{"type":"Reference","table":"sys_user","auto_select":false,"id":"current-user","name":"user","formatType":"text","secure":false,"sensitive":false,"aiInput":false,"list":false}],"applicability":{"type":"Applicability","mode":"script","value":"true"},"roles":[],"scope":"c541a20083891710b4397f29feaad3c7","domain":"global","topic_type":"STANDARD","channels":[],"dialog_acts_enabled":false,"id":"9327243c83815b10b4397f29feaad3d1","name":"chappy_oops","key_phrases":["wrong","broken","oops","mistake","incident"],"nlu_provider":"","nlu_model":"","nlu_model_label":"","nlu_intent":"","nlu_intent_label":"","flexible_conversation_switching":false,"autopilot_topic":false,"design_categories":[],"triggerable_by_notification":false,"description":"Sends users to the Report an AI issue form.","model_type":"nlu_keyword","foundational":false,"modify_confirmation_enabled":false,"context_profiles":[],"title":"Chappy - Something Went Wrong","library":false,"csTopicId":"9ab7e07c83815b10b4397f29feaad3bd","readOnly":false,"nluMapping":"[]"}</design_definition>
+        <design_topic_id>9327243c83815b10b4397f29feaad3d1</design_topic_id>
+        <graph>{
+  "graph_api_version": "1.0.84",
+  "goals": {
+    "primary": {
+      "id": "primary",
+      "trigger": {
+        "type": "primary"
+      },
+      "name": "primary",
+      "applicability": "",
+      "description": "",
+      "nodes": {
+        "026d0caebb7c42c6bd2682897790e194": {
+          "id": "026d0caebb7c42c6bd2682897790e194",
+          "stepType": "Start",
+          "name": "Start",
+          "greetingResponse": {
+            "mode": "simple",
+            "value": ""
+          }
+        },
+        "9faa4ce8507446939f5de6ef44f46568": {
+          "id": "9faa4ce8507446939f5de6ef44f46568",
+          "stepType": "TerminateGoal",
+          "name": "End",
+          "confirmationMessage": {
+            "mode": "simple",
+            "value": ""
+          }
+        },
+        "873020edc62b47149309c5d79740662d": {
+          "id": "873020edc62b47149309c5d79740662d",
+          "stepType": "TextOutput",
+          "name": "Sorry",
+          "secure": false,
+          "value": [
+            {
+              "value": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "text": "Sorry about that! Tell us what happened, and the tool goes back under review right away."
+                    }
+                  ]
+                }
+              ],
+              "mode": "simple",
+              "_key": "20fd367eafb54bb496cf1a95a8dcdb23"
+            }
+          ],
+          "isCollapsible": true,
+          "requestFeedback": true,
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          }
+        },
+        "020418a483a74fcfadafcb102f34e365": {
+          "id": "020418a483a74fcfadafcb102f34e365",
+          "stepType": "LinkOutput",
+          "name": "Report Link",
+          "url": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "/ps?id=sc_cat_item&amp;sys_id=8737d92883c9d710b4397f29feaad346"
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          },
+          "label": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Report an AI Issue"
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          },
+          "header": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Report it here:"
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          },
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "linkType": "single",
+          "introMsg": {
+            "value": "",
+            "mode": "simple"
+          },
+          "listOfLinks": ""
+        }
+      },
+      "edges": [
+        {
+          "id": "d0c6f35246b94304adef9efd86504009",
+          "edgeType": "Edge",
+          "source": "026d0caebb7c42c6bd2682897790e194",
+          "target": "873020edc62b47149309c5d79740662d",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "9bd2ffacb3cf4008aa793c91c06e78f5",
+          "edgeType": "Edge",
+          "source": "873020edc62b47149309c5d79740662d",
+          "target": "020418a483a74fcfadafcb102f34e365",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "b6f466eaddbd4c91b1bb2bdd08a04f06",
+          "edgeType": "Edge",
+          "source": "020418a483a74fcfadafcb102f34e365",
+          "target": "9faa4ce8507446939f5de6ef44f46568",
+          "sourcePort": "",
+          "targetPort": ""
+        }
+      ]
+    }
+  },
+  "variables": {
+    "current-user": {
+      "category": "vaInputs",
+      "id": "current-user",
+      "label": "User",
+      "name": "user",
+      "table": "sys_user",
+      "varType": "reference"
+    }
+  }
+}</graph>
+        <name>chappy_oops</name>
+        <sys_class_name>sys_cb_design_topic</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-06 13:15:14</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>2ab7e07c83815b10b4397f29feaad3d3</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>FlowTopic</sys_name>
+        <sys_package display_value="Permission Slip" source="x_2225490_permis_0">c541a20083891710b4397f29feaad3c7</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Permission Slip">c541a20083891710b4397f29feaad3c7</sys_scope>
+        <sys_update_name>sys_cb_design_topic_2ab7e07c83815b10b4397f29feaad3d3</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-06 13:15:19</sys_updated_on>
+        <type>FlowTopic</type>
+    </sys_cb_design_topic>
+</record_update>

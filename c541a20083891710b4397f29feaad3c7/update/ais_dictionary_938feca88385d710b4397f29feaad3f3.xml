@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="ais_dictionary">
+    <ais_dictionary action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <auto_refresh>24</auto_refresh>
+        <blocked_field/>
+        <case_sensitive>false</case_sensitive>
+        <data_source>x_2225490_permis_0_ai_tool_registry,x_2225490_permis_0_review_decision,x_2225490_permis_0_ai_incident,x_2225490_permis_0_ai_tool_request</data_source>
+        <derived>true</derived>
+        <field/>
+        <label>permission-slip-review Search Profile Default Spell Check Dictionary</label>
+        <last_derived/>
+        <locale>en</locale>
+        <name>x_2225490_permis_0_permission_slip_review_search_profile_default_spell_check_dictionary</name>
+        <publish_id/>
+        <punctuation_sensitive>false</punctuation_sensitive>
+        <state>DRAFT</state>
+        <sys_class_name>ais_dictionary</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-05 19:10:57</sys_created_on>
+        <sys_id>938feca88385d710b4397f29feaad3f3</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name>x_2225490_permis_0_permission_slip_review_search_profile_default_spell_check_dictionary</sys_name>
+        <sys_package display_value="Permission Slip" source="x_2225490_permis_0">c541a20083891710b4397f29feaad3c7</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Permission Slip">c541a20083891710b4397f29feaad3c7</sys_scope>
+        <sys_update_name>ais_dictionary_938feca88385d710b4397f29feaad3f3</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-05 19:10:58</sys_updated_on>
+        <type>SPELLCHECK</type>
+    </ais_dictionary>
+</record_update>

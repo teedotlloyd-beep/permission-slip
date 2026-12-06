@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="m2m_search_context_config_search_source">
+    <m2m_search_context_config_search_source action="INSERT_OR_UPDATE">
+        <order>200</order>
+        <search_context_config display_value="Permission Slip Review Workspace - Workspace Search">788f68a81b85d71029d7cd6e93f13ffa</search_context_config>
+        <source display_value="Permission Slip Review Workspace - x_2225490_permi">c38feca88385d710b4397f29feaad373</source>
+        <sys_class_name>m2m_search_context_config_search_source</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-05 19:10:56</sys_created_on>
+        <sys_id>8b8feca88385d710b4397f29feaad398</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Permission Slip" source="x_2225490_permis_0">c541a20083891710b4397f29feaad3c7</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Permission Slip">c541a20083891710b4397f29feaad3c7</sys_scope>
+        <sys_update_name>m2m_search_context_config_search_source_8b8feca88385d710b4397f29feaad398</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-05 19:10:56</sys_updated_on>
+    </m2m_search_context_config_search_source>
+</record_update>
