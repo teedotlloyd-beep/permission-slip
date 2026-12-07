@@ -2,11 +2,11 @@
 
 **Every AI tool gets a permission slip before it goes to work.**
 
-Hi, I'm Tonieka, a ServiceNow CSA. I built Permission Slip as a portfolio project while studying for my CAD exam. It's a scoped app (`x_2225490_permis_0`) where employees ask for approval before they use an AI tool. A risk rule sorts each request into a tier, the right person approves or rejects it, and approved tools go into a registry that gets reviewed every year. Chappy is the chat helper who answers questions along the way.
+Hi, I'm Tonieka, a ServiceNow CSA. I built Permission Slip as a portfolio project while studying for my CAD exam. It's a scoped app (`x_2225490_permis_0`) where employees ask for approval before they use an AI tool. A risk rule sorts each request into a tier, the right person approves or rejects it, and approved tools go into a registry that gets reviewed every year. Chappy is my AI Chaperone who answers questions along the way.
 
 > I built this on my Personal Developer Instance (Australia release). All the people, schools, tools and data in it are made up.
 
-🎮 **[Try the live demo](https://teedotlloyd-beep.github.io/permission-slip-demo/)** · 📺 [Walkthrough video](#) _(coming soon)_ · [Demo script](docs/DEMO.md) · [Every challenge I hit](docs/CHALLENGES.md)
+🎮 **[Try the live demo](https://teedotlloyd-beep.github.io/permission-slip-demo/)** · 📺 [Walkthrough video](https://teedotlloyd-beep.github.io/permission-slip-demo/video/permission-slip-walkthrough.mp4) · [Demo script](docs/DEMO.md) · [Every challenge I hit](docs/CHALLENGES.md)
 
 ---
 
@@ -208,7 +208,7 @@ None of this is built yet. It's what I'd like to add next, grouped by release.
 
 🎮 **Try it:** [Permission Slip demo](https://teedotlloyd-beep.github.io/permission-slip-demo/)
 
-📺 **Video:** _link coming soon_
+📺 **Video:** [Watch the 2-minute walkthrough](https://teedotlloyd-beep.github.io/permission-slip-demo/video/permission-slip-walkthrough.mp4) (recorded on my clickable demo, with captions and a little theme song)
 
 The video follows my [demo script](docs/DEMO.md):
 
@@ -217,7 +217,7 @@ The video follows my [demo script](docs/DEMO.md):
 3. **Rex**, Penny's manager, approves a Medium tool, and it shows up in the **Registry** with a review date.
 4. Penny reports a problem with the **Oops** button, and that tool goes under review.
 5. **Delores** opens the Review workspace, and **Gerald** the auditor opens the dashboard in read-only mode.
-6. I run the ATF test and it passes.
+6. It wraps up with how everything is locked down by role, plus my ATF test that checks the main path still works.
 
 My PDI goes to sleep when nobody's using it, so I made a **[clickable demo](https://teedotlloyd-beep.github.io/permission-slip-demo/)** you can try anytime. It's a copy of my portal that runs in your browser with sample data. Use **Viewing as** to switch between Penny, Delores, Rex and Gerald, or click **Guided tour**. If you want to see the real thing on ServiceNow, reach out and I'll walk you through it.
 
